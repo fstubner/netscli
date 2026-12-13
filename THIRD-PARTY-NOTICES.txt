@@ -20,14 +20,13 @@ Rust crates in netscli and the NetsCLI desktop app
 
 Licenses, by how many crates use each:
 
-  MIT License (MIT): 485
+  MIT License (MIT): 471
   Unicode License v3 (Unicode-3.0): 19
   ISC License (ISC): 18
-  Apache License 2.0 (Apache-2.0): 8
+  Apache License 2.0 (Apache-2.0): 9
   Mozilla Public License 2.0 (MPL-2.0): 5
   BSD 3-Clause "New" or "Revised" License (BSD-3-Clause): 4
-  Community Data License Agreement Permissive 2.0 (CDLA-Permissive-2.0): 2
-  zlib License (Zlib): 2
+  zlib License (Zlib): 1
 
 Crates that ship the same license text share one copy of it, listed under the
 crates that use it. The source of every crate is published on crates.io at the
@@ -321,8 +320,8 @@ Apache License 2.0 (Apache-2.0)
 ================================================================================
 
 Used by:
-  moka 0.12.15
-    https://crates.io/crates/moka/0.12.15
+  moka 0.12.16
+    https://crates.io/crates/moka/0.12.16
     https://github.com/moka-rs/moka
 
                                  Apache License
@@ -748,8 +747,8 @@ Used by:
   dpi 0.1.2
     https://crates.io/crates/dpi/0.1.2
     https://github.com/rust-windowing/winit
-  tao 0.37.1
-    https://crates.io/crates/tao/0.37.1
+  tao 0.38.0
+    https://crates.io/crates/tao/0.38.0
     https://github.com/tauri-apps/tao
 
 Apache License
@@ -959,14 +958,17 @@ Apache License 2.0 (Apache-2.0)
 ================================================================================
 
 Used by:
+  constant_time_eq 0.6.2
+    https://crates.io/crates/constant_time_eq/0.6.2
+    https://codeberg.org/cesarb/constant_time_eq
   dunce 1.0.5
     https://crates.io/crates/dunce/1.0.5
     https://gitlab.com/kornelski/dunce
   ryu 1.0.23
     https://crates.io/crates/ryu/1.0.23
     https://github.com/dtolnay/ryu
-  sync_wrapper 1.0.2
-    https://crates.io/crates/sync_wrapper/1.0.2
+  sync_wrapper 1.0.3
+    https://crates.io/crates/sync_wrapper/1.0.3
     https://github.com/Actyx/sync_wrapper
 
 Apache License
@@ -1052,8 +1054,8 @@ Used by:
   alloc-no-stdlib 3.0.0
     https://crates.io/crates/alloc-no-stdlib/3.0.0
     https://github.com/dropbox/rust-alloc-no-stdlib
-  brotli 9.0.0
-    https://crates.io/crates/brotli/9.0.0
+  brotli 9.1.5
+    https://crates.io/crates/brotli/9.1.5
     https://github.com/dropbox/rust-brotli
 
 Copyright (c) 2016 Dropbox, Inc.
@@ -1130,81 +1132,6 @@ Redistribution and use in source and binary forms, with or without modification,
 3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-
-================================================================================
-Community Data License Agreement Permissive 2.0 (CDLA-Permissive-2.0)
-================================================================================
-
-Used by:
-  webpki-roots 0.26.11
-    https://crates.io/crates/webpki-roots/0.26.11
-    https://github.com/rustls/webpki-roots
-  webpki-roots 1.0.7
-    https://crates.io/crates/webpki-roots/1.0.7
-    https://github.com/rustls/webpki-roots
-
-# Community Data License Agreement - Permissive - Version 2.0
-
-This is the Community Data License Agreement - Permissive, Version
-2.0 (the "agreement"). Data Provider(s) and Data Recipient(s) agree
-as follows:
-
-## 1. Provision of the Data
-
-1.1. A Data Recipient may use, modify, and share the Data made
-available by Data Provider(s) under this agreement if that Data
-Recipient follows the terms of this agreement.
-
-1.2. This agreement does not impose any restriction on a Data
-Recipient's use, modification, or sharing of any portions of the
-Data that are in the public domain or that may be used, modified,
-or shared under any other legal exception or limitation.
-
-## 2. Conditions for Sharing Data
-
-2.1. A Data Recipient may share Data, with or without modifications, so
-long as the Data Recipient makes available the text of this agreement
-with the shared Data.
-
-## 3. No Restrictions on Results
-
-3.1. This agreement does not impose any restriction or obligations
-with respect to the use, modification, or sharing of Results.
-
-## 4. No Warranty; Limitation of Liability
-
-4.1. All Data Recipients receive the Data subject to the following
-terms:
-
-THE DATA IS PROVIDED ON AN "AS IS" BASIS, WITHOUT REPRESENTATIONS,
-WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED
-INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE,
-NON-INFRINGEMENT, MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
-
-NO DATA PROVIDER SHALL HAVE ANY LIABILITY FOR ANY DIRECT, INDIRECT,
-INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING
-WITHOUT LIMITATION LOST PROFITS), HOWEVER CAUSED AND ON ANY THEORY OF
-LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
-NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE DATA OR RESULTS,
-EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
-
-## 5. Definitions
-
-5.1. "Data" means the material received by a Data Recipient under
-this agreement.
-
-5.2. "Data Provider" means any person who is the source of Data
-provided under this agreement and in reliance on a Data Recipient's
-agreement to its terms.
-
-5.3. "Data Recipient" means any person who receives Data directly
-or indirectly from a Data Provider and agrees to the terms of this
-agreement.
-
-5.4. "Results" means any outcome obtained by computational analysis
-of Data, including for example machine learning models and models'
-insights.
 
 
 ================================================================================
@@ -1804,8 +1731,8 @@ ISC License (ISC)
 ================================================================================
 
 Used by:
-  rustls-webpki 0.103.15
-    https://crates.io/crates/rustls-webpki/0.103.15
+  rustls-webpki 0.103.17
+    https://crates.io/crates/rustls-webpki/0.103.17
     https://github.com/rustls/webpki
 
 Except as otherwise noted, this project is licensed under the following
@@ -1899,8 +1826,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  instability 0.3.12
-    https://crates.io/crates/instability/0.3.12
+  instability 0.3.14
+    https://crates.io/crates/instability/0.3.14
     https://github.com/ratatui/instability
 
 # MIT License
@@ -2077,8 +2004,8 @@ Used by:
   atomic-waker 1.1.2
     https://crates.io/crates/atomic-waker/1.1.2
     https://github.com/smol-rs/atomic-waker
-  futures-lite 2.6.1
-    https://crates.io/crates/futures-lite/2.6.1
+  futures-lite 2.7.0
+    https://crates.io/crates/futures-lite/2.7.0
     https://github.com/smol-rs/futures-lite
 
 ===============================================================================
@@ -2133,13 +2060,24 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  sha2 0.10.9
-    https://crates.io/crates/sha2/0.10.9
-    https://github.com/RustCrypto/hashes
+  sqlx-core 0.9.1
+    https://crates.io/crates/sqlx-core/0.9.1
+    https://github.com/launchbadge/sqlx
+  sqlx-macros-core 0.9.1
+    https://crates.io/crates/sqlx-macros-core/0.9.1
+    https://github.com/launchbadge/sqlx
+  sqlx-macros 0.9.1
+    https://crates.io/crates/sqlx-macros/0.9.1
+    https://github.com/launchbadge/sqlx
+  sqlx-sqlite 0.9.1
+    https://crates.io/crates/sqlx-sqlite/0.9.1
+    https://github.com/launchbadge/sqlx
+  sqlx 0.9.1
+    https://crates.io/crates/sqlx/0.9.1
+    https://github.com/launchbadge/sqlx
 
-Copyright (c) 2006-2009 Graydon Hoare
-Copyright (c) 2009-2013 Mozilla Foundation
-Copyright (c) 2016 Artyom Pavlov
+Copyright (C) SQLx Contributors
+Portions of this work Copyright (C) LaunchBadge, LLC
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -2171,8 +2109,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  brotli 9.0.0
-    https://crates.io/crates/brotli/9.0.0
+  brotli 9.1.5
+    https://crates.io/crates/brotli/9.1.5
     https://github.com/dropbox/rust-brotli
 
 Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.
@@ -2201,50 +2139,11 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  lazy_static 1.5.0
-    https://crates.io/crates/lazy_static/1.5.0
-    https://github.com/rust-lang-nursery/lazy-static.rs
-
-Copyright (c) 2010 The Rust Project Developers
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-
-================================================================================
-MIT License (MIT)
-================================================================================
-
-Used by:
   core-foundation-sys 0.8.7
     https://crates.io/crates/core-foundation-sys/0.8.7
     https://github.com/servo/core-foundation-rs
   core-foundation 0.10.1
     https://crates.io/crates/core-foundation/0.10.1
-    https://github.com/servo/core-foundation-rs
-  core-foundation 0.9.4
-    https://crates.io/crates/core-foundation/0.9.4
     https://github.com/servo/core-foundation-rs
   core-graphics-types 0.2.0
     https://crates.io/crates/core-graphics-types/0.2.0
@@ -2252,8 +2151,8 @@ Used by:
   core-graphics 0.25.0
     https://crates.io/crates/core-graphics/0.25.0
     https://github.com/servo/core-foundation-rs
-  string_cache 0.9.0
-    https://crates.io/crates/string_cache/0.9.0
+  string_cache 0.11.0
+    https://crates.io/crates/string_cache/0.11.0
     https://github.com/servo/string-cache
 
 Copyright (c) 2012-2013 Mozilla Foundation
@@ -2319,8 +2218,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  form_urlencoded 1.2.2
-    https://crates.io/crates/form_urlencoded/1.2.2
+  form_urlencoded 1.2.3
+    https://crates.io/crates/form_urlencoded/1.2.3
     https://github.com/servo/rust-url
 
 Copyright (c) 2013-2016 The rust-url developers
@@ -2361,8 +2260,8 @@ Used by:
   percent-encoding 2.3.2
     https://crates.io/crates/percent-encoding/2.3.2
     https://github.com/servo/rust-url/
-  url 2.5.8
-    https://crates.io/crates/url/2.5.8
+  url 2.5.9
+    https://crates.io/crates/url/2.5.9
     https://github.com/servo/rust-url
 
 Copyright (c) 2013-2025 The rust-url developers
@@ -2397,21 +2296,18 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  cfg-if 1.0.4
-    https://crates.io/crates/cfg-if/1.0.4
+  cfg-if 1.0.5
+    https://crates.io/crates/cfg-if/1.0.5
     https://github.com/rust-lang/cfg-if
-  filetime 0.2.29
-    https://crates.io/crates/filetime/0.2.29
+  filetime 0.2.30
+    https://crates.io/crates/filetime/0.2.30
     https://github.com/alexcrichton/filetime
-  openssl-probe 0.2.1
-    https://crates.io/crates/openssl-probe/0.2.1
+  openssl-probe 0.2.2
+    https://crates.io/crates/openssl-probe/0.2.2
     https://github.com/rustls/openssl-probe
-  socket2 0.6.3
-    https://crates.io/crates/socket2/0.6.3
+  socket2 0.6.7
+    https://crates.io/crates/socket2/0.6.7
     https://github.com/rust-lang/socket2
-  toml_datetime 0.6.3
-    https://crates.io/crates/toml_datetime/0.6.3
-    https://github.com/toml-rs/toml
 
 Copyright (c) 2014 Alex Crichton
 
@@ -2445,8 +2341,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  mio 1.2.0
-    https://crates.io/crates/mio/1.2.0
+  mio 1.2.6
+    https://crates.io/crates/mio/1.2.6
     https://github.com/tokio-rs/mio
 
 Copyright (c) 2014 Carl Lerche and other MIO contributors
@@ -2478,8 +2374,8 @@ Used by:
   errno 0.2.8
     https://crates.io/crates/errno/0.2.8
     https://github.com/lambda-fairy/rust-errno
-  errno 0.3.14
-    https://crates.io/crates/errno/0.3.14
+  errno 0.3.15
+    https://crates.io/crates/errno/0.3.15
     https://github.com/lambda-fairy/rust-errno
 
 Copyright (c) 2014 Chris Wong
@@ -2514,8 +2410,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  mime 0.3.17
-    https://crates.io/crates/mime/0.3.17
+  mime 0.3.18
+    https://crates.io/crates/mime/0.3.18
     https://github.com/hyperium/mime
 
 Copyright (c) 2014 Sean McArthur
@@ -2548,26 +2444,26 @@ Used by:
   bitflags 1.3.2
     https://crates.io/crates/bitflags/1.3.2
     https://github.com/bitflags/bitflags
-  bitflags 2.13.1
-    https://crates.io/crates/bitflags/2.13.1
+  bitflags 2.13.2
+    https://crates.io/crates/bitflags/2.13.2
     https://github.com/bitflags/bitflags
-  glob 0.3.3
-    https://crates.io/crates/glob/0.3.3
+  glob 0.3.4
+    https://crates.io/crates/glob/0.3.4
     https://github.com/rust-lang/glob
-  log 0.4.30
-    https://crates.io/crates/log/0.4.30
+  log 0.4.35
+    https://crates.io/crates/log/0.4.35
     https://github.com/rust-lang/log
   num-traits 0.2.19
     https://crates.io/crates/num-traits/0.2.19
     https://github.com/rust-num/num-traits
-  regex-automata 0.4.14
-    https://crates.io/crates/regex-automata/0.4.14
+  regex-automata 0.4.19
+    https://crates.io/crates/regex-automata/0.4.19
     https://github.com/rust-lang/regex
-  regex-syntax 0.8.10
-    https://crates.io/crates/regex-syntax/0.8.10
+  regex-syntax 0.8.12
+    https://crates.io/crates/regex-syntax/0.8.12
     https://github.com/rust-lang/regex
-  regex 1.12.3
-    https://crates.io/crates/regex/1.12.3
+  regex 1.13.2
+    https://crates.io/crates/regex/1.13.2
     https://github.com/rust-lang/regex
 
 Copyright (c) 2014 The Rust Project Developers
@@ -2602,8 +2498,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  uuid 1.23.1
-    https://crates.io/crates/uuid/1.23.1
+  uuid 1.29.3
+    https://crates.io/crates/uuid/1.29.3
     https://github.com/uuid-rs/uuid
 
 Copyright (c) 2014 The Rust Project Developers
@@ -2639,14 +2535,14 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  html5ever 0.39.0
-    https://crates.io/crates/html5ever/0.39.0
+  html5ever 0.40.1
+    https://crates.io/crates/html5ever/0.40.1
     https://github.com/servo/html5ever
-  markup5ever 0.39.0
-    https://crates.io/crates/markup5ever/0.39.0
+  markup5ever 0.40.0
+    https://crates.io/crates/markup5ever/0.40.0
     https://github.com/servo/html5ever
-  web_atoms 0.2.4
-    https://crates.io/crates/web_atoms/0.2.4
+  web_atoms 0.3.0
+    https://crates.io/crates/web_atoms/0.3.0
     https://github.com/servo/html5ever
 
 Copyright (c) 2014 The html5ever Project Developers
@@ -2674,6 +2570,36 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+
+
+================================================================================
+MIT License (MIT)
+================================================================================
+
+Used by:
+  libsqlite3-sys 0.40.0
+    https://crates.io/crates/libsqlite3-sys/0.40.0
+    https://github.com/rusqlite/rusqlite
+
+Copyright (c) 2014 The rusqlite developers
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
 
 
 ================================================================================
@@ -2735,8 +2661,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  dbus 0.9.11
-    https://crates.io/crates/dbus/0.9.11
+  dbus 0.9.12
+    https://crates.io/crates/dbus/0.9.12
     https://github.com/diwic/dbus-rs
   libdbus-sys 0.2.7
     https://crates.io/crates/libdbus-sys/0.2.7
@@ -2767,38 +2693,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  libsqlite3-sys 0.30.1
-    https://crates.io/crates/libsqlite3-sys/0.30.1
-    https://github.com/rusqlite/rusqlite
-
-Copyright (c) 2014-2021 The rusqlite developers
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
-
-
-================================================================================
-MIT License (MIT)
-================================================================================
-
-Used by:
-  flate2 1.1.10
-    https://crates.io/crates/flate2/1.1.10
+  flate2 1.1.11
+    https://crates.io/crates/flate2/1.1.11
     https://github.com/rust-lang/flate2-rs
 
 Copyright (c) 2014-2026 Alex Crichton
@@ -2833,8 +2729,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  hyper 1.10.0
-    https://crates.io/crates/hyper/1.10.0
+  hyper 1.13.1
+    https://crates.io/crates/hyper/1.13.1
     https://github.com/hyperium/hyper
 
 Copyright (c) 2014-2026 Sean McArthur
@@ -2863,17 +2759,17 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  either 1.16.0
-    https://crates.io/crates/either/1.16.0
+  either 1.19.0
+    https://crates.io/crates/either/1.19.0
     https://github.com/rayon-rs/either
   itertools 0.14.0
     https://crates.io/crates/itertools/0.14.0
     https://github.com/rust-itertools/itertools
-  serde_with 3.22.0
-    https://crates.io/crates/serde_with/3.22.0
+  serde_with 3.25.0
+    https://crates.io/crates/serde_with/3.25.0
     https://github.com/jonasbb/serde_with/
-  serde_with_macros 3.22.0
-    https://crates.io/crates/serde_with_macros/3.22.0
+  serde_with_macros 3.25.0
+    https://crates.io/crates/serde_with_macros/3.25.0
     https://github.com/jonasbb/serde_with/
 
 Copyright (c) 2015
@@ -2908,8 +2804,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  plist 1.10.0
-    https://crates.io/crates/plist/1.10.0
+  plist 1.10.5
+    https://crates.io/crates/plist/1.10.5
     https://github.com/ebarnard/rust-plist/
 
 Copyright (c) 2015 Edward Barnard
@@ -2973,8 +2869,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  tendril 0.5.0
-    https://crates.io/crates/tendril/0.5.0
+  tendril 0.5.1
+    https://crates.io/crates/tendril/0.5.1
     https://github.com/servo/html5ever
 
 Copyright (c) 2015 Keegan McAllister
@@ -3012,8 +2908,8 @@ Used by:
   tempfile 3.27.0
     https://crates.io/crates/tempfile/3.27.0
     https://github.com/Stebalien/tempfile
-  xattr 1.6.1
-    https://crates.io/crates/xattr/1.6.1
+  xattr 1.7.0
+    https://crates.io/crates/xattr/1.7.0
     https://github.com/Stebalien/xattr
 
 Copyright (c) 2015 Steven Allen
@@ -3048,14 +2944,14 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  hickory-net 0.26.3
-    https://crates.io/crates/hickory-net/0.26.3
+  hickory-net 0.26.4
+    https://crates.io/crates/hickory-net/0.26.4
     https://github.com/hickory-dns/hickory-dns
-  hickory-proto 0.26.3
-    https://crates.io/crates/hickory-proto/0.26.3
+  hickory-proto 0.26.4
+    https://crates.io/crates/hickory-proto/0.26.4
     https://github.com/hickory-dns/hickory-dns
-  hickory-resolver 0.26.3
-    https://crates.io/crates/hickory-resolver/0.26.3
+  hickory-resolver 0.26.4
+    https://crates.io/crates/hickory-resolver/0.26.4
     https://github.com/hickory-dns/hickory-dns
 
 Copyright (c) 2015 The Hickory DNS Developers
@@ -3085,17 +2981,14 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  heck 0.4.1
-    https://crates.io/crates/heck/0.4.1
-    https://github.com/withoutboats/heck
   heck 0.5.0
     https://crates.io/crates/heck/0.5.0
     https://github.com/withoutboats/heck
-  unicode-segmentation 1.13.2
-    https://crates.io/crates/unicode-segmentation/1.13.2
+  unicode-segmentation 1.14.0
+    https://crates.io/crates/unicode-segmentation/1.14.0
     https://github.com/unicode-rs/unicode-segmentation
-  unicode-width 0.2.2
-    https://crates.io/crates/unicode-width/0.2.2
+  unicode-width 0.2.3
+    https://crates.io/crates/unicode-width/0.2.3
     https://github.com/unicode-rs/unicode-width
 
 Copyright (c) 2015 The Rust Project Developers
@@ -3160,9 +3053,6 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  png 0.17.16
-    https://crates.io/crates/png/0.17.16
-    https://github.com/image-rs/image-png
   png 0.18.1
     https://crates.io/crates/png/0.18.1
     https://github.com/image-rs/image-png
@@ -3199,11 +3089,12 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  schannel 0.1.29
-    https://crates.io/crates/schannel/0.1.29
+  schannel 0.1.31
+    https://crates.io/crates/schannel/0.1.31
     https://github.com/steffengy/schannel-rs
 
 Copyright (c) 2015 steffengy
+Portions of `src/link.rs` copyright (c) Microsoft Corporation.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
@@ -3369,14 +3260,11 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  hashbrown 0.15.5
-    https://crates.io/crates/hashbrown/0.15.5
-    https://github.com/rust-lang/hashbrown
   hashbrown 0.16.1
     https://crates.io/crates/hashbrown/0.16.1
     https://github.com/rust-lang/hashbrown
-  hashbrown 0.17.1
-    https://crates.io/crates/hashbrown/0.17.1
+  hashbrown 0.17.2
+    https://crates.io/crates/hashbrown/0.17.2
     https://github.com/rust-lang/hashbrown
 
 Copyright (c) 2016 Amanieu d'Antras
@@ -3411,44 +3299,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  serde_urlencoded 0.7.1
-    https://crates.io/crates/serde_urlencoded/0.7.1
-    https://github.com/nox/serde_urlencoded
-
-Copyright (c) 2016 Anthony Ramine
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-
-================================================================================
-MIT License (MIT)
-================================================================================
-
-Used by:
-  webkit2gtk-sys 2.0.2
-    https://crates.io/crates/webkit2gtk-sys/2.0.2
+  webkit2gtk-sys 3.1.0
+    https://crates.io/crates/webkit2gtk-sys/3.1.0
     https://github.com/tauri-apps/webkit2gtk-rs
 
 Copyright (c) 2016 Boucher, Antoni <bouanto@zoho.com>
@@ -3476,8 +3328,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  webkit2gtk 2.0.2
-    https://crates.io/crates/webkit2gtk/2.0.2
+  webkit2gtk 3.1.0
+    https://crates.io/crates/webkit2gtk/3.1.0
     https://github.com/tauri-apps/webkit2gtk-rs
 
 Copyright (c) 2016 Boucher, Antoni <bouanto@zoho.com>
@@ -3546,11 +3398,11 @@ Used by:
   hyper-rustls 0.27.10
     https://crates.io/crates/hyper-rustls/0.27.10
     https://github.com/rustls/hyper-rustls
-  rustls-native-certs 0.8.4
-    https://crates.io/crates/rustls-native-certs/0.8.4
+  rustls-native-certs 0.8.5
+    https://crates.io/crates/rustls-native-certs/0.8.5
     https://github.com/rustls/rustls-native-certs
-  rustls 0.23.45
-    https://crates.io/crates/rustls/0.23.45
+  rustls 0.23.49
+    https://crates.io/crates/rustls/0.23.49
     https://github.com/rustls/rustls
 
 Copyright (c) 2016 Joseph Birr-Pixton <jpixton@gmail.com>
@@ -3594,8 +3446,8 @@ Used by:
   parking_lot_core 0.9.12
     https://crates.io/crates/parking_lot_core/0.9.12
     https://github.com/Amanieu/parking_lot
-  thread_local 1.1.9
-    https://crates.io/crates/thread_local/1.1.9
+  thread_local 1.1.10
+    https://crates.io/crates/thread_local/1.1.10
     https://github.com/Amanieu/thread_local-rs
 
 Copyright (c) 2016 The Rust Project Developers
@@ -3666,8 +3518,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  indexmap 2.14.0
-    https://crates.io/crates/indexmap/2.14.0
+  indexmap 2.15.0
+    https://crates.io/crates/indexmap/2.15.0
     https://github.com/indexmap-rs/indexmap
 
 Copyright (c) 2016--2017
@@ -3702,8 +3554,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  equivalent 1.0.2
-    https://crates.io/crates/equivalent/1.0.2
+  equivalent 1.0.3
+    https://crates.io/crates/equivalent/1.0.3
     https://github.com/indexmap-rs/equivalent
 
 Copyright (c) 2016--2023
@@ -3774,8 +3626,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  reqwest 0.13.4
-    https://crates.io/crates/reqwest/0.13.4
+  reqwest 0.13.5
+    https://crates.io/crates/reqwest/0.13.5
     https://github.com/seanmonstar/reqwest
 
 Copyright (c) 2016-2026 Sean McArthur
@@ -3805,11 +3657,14 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  digest 0.10.7
-    https://crates.io/crates/digest/0.10.7
-    https://github.com/RustCrypto/traits
+  sha2 0.11.3
+    https://crates.io/crates/sha2/0.11.3
+    https://github.com/RustCrypto/hashes
 
-Copyright (c) 2017 Artyom Pavlov
+Copyright (c) 2016-2026 The RustCrypto Project Developers
+Copyright (c) 2016 Artyom Pavlov
+Copyright (c) 2009-2013 Mozilla Foundation
+Copyright (c) 2006-2009 Graydon Hoare
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -3906,8 +3761,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  ipconfig 0.3.4
-    https://crates.io/crates/ipconfig/0.3.4
+  ipconfig 0.3.5
+    https://crates.io/crates/ipconfig/0.3.5
     https://github.com/liranringel/ipconfig
 
 Copyright (c) 2017 Liran Ringel
@@ -4042,8 +3897,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  cookie 0.18.1
-    https://crates.io/crates/cookie/0.18.1
+  cookie 0.18.4
+    https://crates.io/crates/cookie/0.18.4
     https://github.com/SergioBenitez/cookie-rs
 
 Copyright (c) 2017 Sergio Benitez
@@ -4079,8 +3934,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  foreign-types-macros 0.2.3
-    https://crates.io/crates/foreign-types-macros/0.2.3
+  foreign-types-macros 0.2.4
+    https://crates.io/crates/foreign-types-macros/0.2.4
     https://github.com/sfackler/foreign-types
   foreign-types-shared 0.3.1
     https://crates.io/crates/foreign-types-shared/0.3.1
@@ -4115,8 +3970,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  http 1.4.1
-    https://crates.io/crates/http/1.4.1
+  http 1.6.0
+    https://crates.io/crates/http/1.6.0
     https://github.com/hyperium/http
 
 Copyright (c) 2017 http-rs authors
@@ -4190,8 +4045,8 @@ Used by:
   signal-hook-mio 0.2.5
     https://crates.io/crates/signal-hook-mio/0.2.5
     https://github.com/vorner/signal-hook
-  signal-hook-registry 1.4.8
-    https://crates.io/crates/signal-hook-registry/1.4.8
+  signal-hook-registry 1.4.9
+    https://crates.io/crates/signal-hook-registry/1.4.9
     https://github.com/vorner/signal-hook
   signal-hook 0.3.18
     https://crates.io/crates/signal-hook/0.3.18
@@ -4265,8 +4120,45 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  bytes 1.11.1
-    https://crates.io/crates/bytes/1.11.1
+  digest 0.11.3
+    https://crates.io/crates/digest/0.11.3
+    https://github.com/RustCrypto/traits
+
+Copyright (c) 2017-2025 RustCrypto Developers
+Copyright (c) 2017 Artyom Pavlov
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+
+================================================================================
+MIT License (MIT)
+================================================================================
+
+Used by:
+  bytes 1.12.2
+    https://crates.io/crates/bytes/1.12.2
     https://github.com/tokio-rs/bytes
 
 Copyright (c) 2018 Carl Lerche
@@ -4301,9 +4193,9 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  smallvec 1.15.1
-    https://crates.io/crates/smallvec/1.15.1
-    https://github.com/servo/rust-smallvec
+  smallvec 1.16.6
+    https://crates.io/crates/smallvec/1.16.6
+    https://github.com/smallvec/smallvec
 
 Copyright (c) 2018 The Servo Project Developers
 
@@ -4337,8 +4229,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  want 0.3.1
-    https://crates.io/crates/want/0.3.1
+  want 0.3.2
+    https://crates.io/crates/want/0.3.2
     https://github.com/seanmonstar/want
 
 Copyright (c) 2018-2019 Sean McArthur
@@ -4361,42 +4253,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-
-
-================================================================================
-MIT License (MIT)
-================================================================================
-
-Used by:
-  block-buffer 0.10.4
-    https://crates.io/crates/block-buffer/0.10.4
-    https://github.com/RustCrypto/utils
-
-Copyright (c) 2018-2019 The RustCrypto Project Developers
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
 
 
 ================================================================================
@@ -4506,6 +4362,42 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
+  block-buffer 0.12.2
+    https://crates.io/crates/block-buffer/0.12.2
+    https://github.com/RustCrypto/utils
+
+Copyright (c) 2018-2025 The RustCrypto Project Developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+
+================================================================================
+MIT License (MIT)
+================================================================================
+
+Used by:
   getrandom 0.3.4
     https://crates.io/crates/getrandom/0.3.4
     https://github.com/rust-random/getrandom
@@ -4579,8 +4471,44 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  getrandom 0.4.2
-    https://crates.io/crates/getrandom/0.4.2
+  zeroize 1.9.2
+    https://crates.io/crates/zeroize/1.9.2
+    https://github.com/RustCrypto/utils
+
+Copyright (c) 2018-2026 The RustCrypto Project Developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+
+================================================================================
+MIT License (MIT)
+================================================================================
+
+Used by:
+  getrandom 0.4.4
+    https://crates.io/crates/getrandom/0.4.4
     https://github.com/rust-random/getrandom
 
 Copyright (c) 2018-2026 The rust-random Project Developers
@@ -4784,11 +4712,11 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  tracing-attributes 0.1.31
-    https://crates.io/crates/tracing-attributes/0.1.31
+  tracing-attributes 0.1.32
+    https://crates.io/crates/tracing-attributes/0.1.32
     https://github.com/tokio-rs/tracing
-  tracing-core 0.1.36
-    https://crates.io/crates/tracing-core/0.1.36
+  tracing-core 0.1.37
+    https://crates.io/crates/tracing-core/0.1.37
     https://github.com/tokio-rs/tracing
   tracing-log 0.2.0
     https://crates.io/crates/tracing-log/0.2.0
@@ -4913,11 +4841,14 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  http-body 1.0.1
-    https://crates.io/crates/http-body/1.0.1
+  http-body-util 0.1.5
+    https://crates.io/crates/http-body-util/0.1.5
+    https://github.com/hyperium/http-body
+  http-body 1.1.0
+    https://crates.io/crates/http-body/1.1.0
     https://github.com/hyperium/http-body
 
-Copyright (c) 2019-2024 Sean McArthur & Hyper Contributors
+Copyright (c) 2019-2026 Sean McArthur & Hyper Contributors
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -4949,45 +4880,12 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  http-body-util 0.1.3
-    https://crates.io/crates/http-body-util/0.1.3
-    https://github.com/hyperium/http-body
-
-Copyright (c) 2019-2025 Sean McArthur & Hyper Contributors
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-
-================================================================================
-MIT License (MIT)
-================================================================================
-
-Used by:
-  chacha20 0.10.0
-    https://crates.io/crates/chacha20/0.10.0
+  chacha20 0.10.2
+    https://crates.io/crates/chacha20/0.10.2
     https://github.com/RustCrypto/stream-ciphers
+  zeroize_derive 1.5.0
+    https://crates.io/crates/zeroize_derive/1.5.0
+    https://github.com/RustCrypto/utils
 
 Copyright (c) 2019-2026 The RustCrypto Project Developers
 
@@ -5057,54 +4955,6 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  sqlx-core 0.8.6
-    https://crates.io/crates/sqlx-core/0.8.6
-    https://github.com/launchbadge/sqlx
-  sqlx-macros-core 0.8.6
-    https://crates.io/crates/sqlx-macros-core/0.8.6
-    https://github.com/launchbadge/sqlx
-  sqlx-macros 0.8.6
-    https://crates.io/crates/sqlx-macros/0.8.6
-    https://github.com/launchbadge/sqlx
-  sqlx-sqlite 0.8.6
-    https://crates.io/crates/sqlx-sqlite/0.8.6
-    https://github.com/launchbadge/sqlx
-  sqlx 0.8.6
-    https://crates.io/crates/sqlx/0.8.6
-    https://github.com/launchbadge/sqlx
-
-Copyright (c) 2020 LaunchBadge, LLC
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-
-================================================================================
-MIT License (MIT)
-================================================================================
-
-Used by:
   document-features 0.2.12
     https://crates.io/crates/document-features/0.2.12
     https://github.com/slint-ui/document-features
@@ -5135,8 +4985,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  litrs 1.0.0
-    https://crates.io/crates/litrs/1.0.0
+  litrs 1.1.0
+    https://crates.io/crates/litrs/1.1.0
     https://github.com/LukasKalbertodt/litrs
 
 Copyright (c) 2020 Project Developers
@@ -5171,14 +5021,14 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  cpufeatures 0.2.17
-    https://crates.io/crates/cpufeatures/0.2.17
-    https://github.com/RustCrypto/utils
-  cpufeatures 0.3.0
-    https://crates.io/crates/cpufeatures/0.3.0
+  const-oid 0.10.3
+    https://crates.io/crates/const-oid/0.10.3
+    https://github.com/RustCrypto/formats
+  cpufeatures 0.3.2
+    https://crates.io/crates/cpufeatures/0.3.2
     https://github.com/RustCrypto/utils
 
-Copyright (c) 2020-2025 The RustCrypto Project Developers
+Copyright (c) 2020-2026 The RustCrypto Project Developers
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -5210,8 +5060,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  num_threads 0.1.7
-    https://crates.io/crates/num_threads/0.1.7
+  num_threads 0.1.8
+    https://crates.io/crates/num_threads/0.1.8
     https://github.com/jhpratt/num_threads
 
 Copyright (c) 2021 Jacob Pratt
@@ -5240,11 +5090,11 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  crypto-common 0.1.7
-    https://crates.io/crates/crypto-common/0.1.7
+  crypto-common 0.2.2
+    https://crates.io/crates/crypto-common/0.2.2
     https://github.com/RustCrypto/traits
 
-Copyright (c) 2021 RustCrypto Developers
+Copyright (c) 2021-2026 RustCrypto Developers
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -5312,8 +5162,44 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  rustls-pki-types 1.14.1
-    https://crates.io/crates/rustls-pki-types/1.14.1
+  hybrid-array 0.4.16
+    https://crates.io/crates/hybrid-array/0.4.16
+    https://github.com/RustCrypto/hybrid-array
+
+Copyright (c) 2022-2026 The RustCrypto Project Developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+
+================================================================================
+MIT License (MIT)
+================================================================================
+
+Used by:
+  rustls-pki-types 1.16.0
+    https://crates.io/crates/rustls-pki-types/1.16.0
     https://github.com/rustls/pki-types
 
 Copyright (c) 2023 Dirkjan Ochtman <dirkjan@ochtman.nl>
@@ -5348,8 +5234,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  powerfmt 0.2.0
-    https://crates.io/crates/powerfmt/0.2.0
+  powerfmt 0.2.1
+    https://crates.io/crates/powerfmt/0.2.1
     https://github.com/jhpratt/powerfmt
 
 Copyright (c) 2023 Jacob Pratt et al.
@@ -5378,11 +5264,11 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  bit-set 0.8.0
-    https://crates.io/crates/bit-set/0.8.0
-    https://github.com/contain-rs/bit-set
-  bit-vec 0.8.0
-    https://crates.io/crates/bit-vec/0.8.0
+  bit-set 0.11.1
+    https://crates.io/crates/bit-set/0.11.1
+    https://github.com/contain-rs/bit-vec
+  bit-vec 0.10.2
+    https://crates.io/crates/bit-vec/0.10.2
     https://github.com/contain-rs/bit-vec
 
 Copyright (c) 2023 The Rust Project Developers
@@ -5417,8 +5303,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  swift-rs 1.0.8
-    https://crates.io/crates/swift-rs/1.0.8
+  swift-rs 1.0.9
+    https://crates.io/crates/swift-rs/1.0.9
     https://github.com/Brendonovich/swift-rs
 
 Copyright (c) 2023 The swift-rs Developers
@@ -5447,8 +5333,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  hyper-util 0.1.20
-    https://crates.io/crates/hyper-util/0.1.20
+  hyper-util 0.1.22
+    https://crates.io/crates/hyper-util/0.1.22
     https://github.com/hyperium/hyper-util
 
 Copyright (c) 2023-2025 Sean McArthur
@@ -5477,8 +5363,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  ratatui-macros 0.7.0
-    https://crates.io/crates/ratatui-macros/0.7.0
+  ratatui-macros 0.7.2
+    https://crates.io/crates/ratatui-macros/0.7.2
     https://github.com/ratatui/ratatui
 
 Copyright (c) 2024 Dheepak Krishnamurthy
@@ -5508,8 +5394,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  deranged 0.5.8
-    https://crates.io/crates/deranged/0.5.8
+  deranged 0.5.9
+    https://crates.io/crates/deranged/0.5.9
     https://github.com/jhpratt/deranged
 
 Copyright (c) 2024 Jacob Pratt et al.
@@ -5577,8 +5463,8 @@ Used by:
   system-configuration-sys 0.6.0
     https://crates.io/crates/system-configuration-sys/0.6.0
     https://github.com/mullvad/system-configuration-rs
-  system-configuration 0.7.0
-    https://crates.io/crates/system-configuration/0.7.0
+  system-configuration 0.8.0
+    https://crates.io/crates/system-configuration/0.8.0
     https://github.com/mullvad/system-configuration-rs
 
 Copyright (c) 2024 Mullvad VPN AB
@@ -5613,20 +5499,20 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  zbus 5.15.0
-    https://crates.io/crates/zbus/5.15.0
+  zbus 5.19.0
+    https://crates.io/crates/zbus/5.19.0
     https://github.com/z-galaxy/zbus/
-  zbus_macros 5.15.0
-    https://crates.io/crates/zbus_macros/5.15.0
+  zbus_macros 5.19.0
+    https://crates.io/crates/zbus_macros/5.19.0
     https://github.com/z-galaxy/zbus/
-  zbus_names 4.3.2
-    https://crates.io/crates/zbus_names/4.3.2
+  zbus_names 4.3.5
+    https://crates.io/crates/zbus_names/4.3.5
     https://github.com/z-galaxy/zbus/
-  zvariant 5.11.0
-    https://crates.io/crates/zvariant/5.11.0
+  zvariant 5.15.1
+    https://crates.io/crates/zvariant/5.15.1
     https://github.com/z-galaxy/zbus/
-  zvariant_derive 5.11.0
-    https://crates.io/crates/zvariant_derive/5.11.0
+  zvariant_derive 5.15.1
+    https://crates.io/crates/zvariant_derive/5.15.1
     https://github.com/z-galaxy/zbus/
 
 Copyright (c) 2024 Zeeshan Ali Khan & zbus contributors
@@ -5661,41 +5547,77 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  anstream 1.0.0
-    https://crates.io/crates/anstream/1.0.0
+  zcheapstr 1.4.0
+    https://crates.io/crates/zcheapstr/1.4.0
+    https://github.com/z-galaxy/zcheapstr/
+
+Copyright (c) 2026 Zeeshan Ali Khan & zcheapstr contributors
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+
+================================================================================
+MIT License (MIT)
+================================================================================
+
+Used by:
+  anstream 1.0.1
+    https://crates.io/crates/anstream/1.0.1
     https://github.com/rust-cli/anstyle.git
-  anstyle-parse 1.0.0
-    https://crates.io/crates/anstyle-parse/1.0.0
+  anstyle-parse 1.0.1
+    https://crates.io/crates/anstyle-parse/1.0.1
     https://github.com/rust-cli/anstyle.git
-  anstyle-query 1.1.5
-    https://crates.io/crates/anstyle-query/1.1.5
+  anstyle-query 1.1.6
+    https://crates.io/crates/anstyle-query/1.1.6
     https://github.com/rust-cli/anstyle.git
-  anstyle-wincon 3.0.11
-    https://crates.io/crates/anstyle-wincon/3.0.11
+  anstyle-wincon 3.0.12
+    https://crates.io/crates/anstyle-wincon/3.0.12
     https://github.com/rust-cli/anstyle.git
-  anstyle 1.0.14
-    https://crates.io/crates/anstyle/1.0.14
+  anstyle 1.0.15
+    https://crates.io/crates/anstyle/1.0.15
     https://github.com/rust-cli/anstyle.git
-  clap 4.6.7
-    https://crates.io/crates/clap/4.6.7
+  clap 4.6.10
+    https://crates.io/crates/clap/4.6.10
     https://github.com/clap-rs/clap
-  clap_builder 4.6.7
-    https://crates.io/crates/clap_builder/4.6.7
+  clap_builder 4.6.10
+    https://crates.io/crates/clap_builder/4.6.10
     https://github.com/clap-rs/clap
-  clap_complete 4.6.11
-    https://crates.io/crates/clap_complete/4.6.11
+  clap_complete 4.6.12
+    https://crates.io/crates/clap_complete/4.6.12
     https://github.com/clap-rs/clap
-  clap_derive 4.6.7
-    https://crates.io/crates/clap_derive/4.6.7
+  clap_derive 4.6.9
+    https://crates.io/crates/clap_derive/4.6.9
     https://github.com/clap-rs/clap
-  clap_lex 1.1.0
-    https://crates.io/crates/clap_lex/1.1.0
+  clap_lex 1.1.2
+    https://crates.io/crates/clap_lex/1.1.2
     https://github.com/clap-rs/clap
-  clap_mangen 0.3.3
-    https://crates.io/crates/clap_mangen/0.3.3
+  clap_mangen 0.3.4
+    https://crates.io/crates/clap_mangen/0.3.4
     https://github.com/clap-rs/clap
-  colorchoice 1.0.5
-    https://crates.io/crates/colorchoice/1.0.5
+  colorchoice 1.0.6
+    https://crates.io/crates/colorchoice/1.0.6
     https://github.com/rust-cli/anstyle.git
   is_terminal_polyfill 1.70.2
     https://crates.io/crates/is_terminal_polyfill/1.70.2
@@ -5706,29 +5628,23 @@ Used by:
   roff 1.1.1
     https://crates.io/crates/roff/1.1.1
     https://github.com/rust-cli/roff-rs
-  serde_spanned 1.1.1
-    https://crates.io/crates/serde_spanned/1.1.1
+  serde_spanned 1.1.3
+    https://crates.io/crates/serde_spanned/1.1.3
     https://github.com/toml-rs/toml
-  toml 1.1.2+spec-1.1.0
-    https://crates.io/crates/toml/1.1.2+spec-1.1.0
+  toml 1.2.3+spec-1.1.0
+    https://crates.io/crates/toml/1.2.3+spec-1.1.0
     https://github.com/toml-rs/toml
-  toml_datetime 1.1.1+spec-1.1.0
-    https://crates.io/crates/toml_datetime/1.1.1+spec-1.1.0
+  toml_datetime 1.1.3+spec-1.1.0
+    https://crates.io/crates/toml_datetime/1.1.3+spec-1.1.0
     https://github.com/toml-rs/toml
-  toml_edit 0.19.15
-    https://crates.io/crates/toml_edit/0.19.15
+  toml_edit 0.25.21+spec-1.1.0
+    https://crates.io/crates/toml_edit/0.25.21+spec-1.1.0
     https://github.com/toml-rs/toml
-  toml_edit 0.20.2
-    https://crates.io/crates/toml_edit/0.20.2
+  toml_parser 1.1.7+spec-1.1.0
+    https://crates.io/crates/toml_parser/1.1.7+spec-1.1.0
     https://github.com/toml-rs/toml
-  toml_edit 0.25.12+spec-1.1.0
-    https://crates.io/crates/toml_edit/0.25.12+spec-1.1.0
-    https://github.com/toml-rs/toml
-  toml_parser 1.1.2+spec-1.1.0
-    https://crates.io/crates/toml_parser/1.1.2+spec-1.1.0
-    https://github.com/toml-rs/toml
-  toml_writer 1.1.1+spec-1.1.0
-    https://crates.io/crates/toml_writer/1.1.1+spec-1.1.0
+  toml_writer 1.2.0+spec-1.1.0
+    https://crates.io/crates/toml_writer/1.2.0+spec-1.1.0
     https://github.com/toml-rs/toml
 
 Copyright (c) Individual contributors
@@ -5787,14 +5703,14 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  time-core 0.1.8
-    https://crates.io/crates/time-core/0.1.8
+  time-core 0.1.9
+    https://crates.io/crates/time-core/0.1.9
     https://github.com/time-rs/time
-  time-macros 0.2.27
-    https://crates.io/crates/time-macros/0.2.27
+  time-macros 0.2.32
+    https://crates.io/crates/time-macros/0.2.32
     https://github.com/time-rs/time
-  time 0.3.47
-    https://crates.io/crates/time/0.3.47
+  time 0.3.55
+    https://crates.io/crates/time/0.3.55
     https://github.com/time-rs/time
 
 Copyright (c) Jacob Pratt et al.
@@ -5823,8 +5739,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  libc 0.2.189
-    https://crates.io/crates/libc/0.2.189
+  libc 0.2.191
+    https://crates.io/crates/libc/0.2.191
     https://github.com/rust-lang/libc
 
 Copyright (c) The Rust Project Developers
@@ -5931,8 +5847,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  synstructure 0.13.2
-    https://crates.io/crates/synstructure/0.13.2
+  synstructure 0.14.0
+    https://crates.io/crates/synstructure/0.14.0
     https://github.com/mystor/synstructure
 
 Copyright 2016 Nika Layzell
@@ -5949,8 +5865,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  ipnet 2.12.2
-    https://crates.io/crates/ipnet/2.12.2
+  ipnet 2.12.3
+    https://crates.io/crates/ipnet/2.12.3
     https://github.com/krisprice/ipnet
 
 Copyright 2017 Juniper Networks, Inc.
@@ -5967,8 +5883,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  rand 0.10.1
-    https://crates.io/crates/rand/0.10.1
+  rand 0.10.5
+    https://crates.io/crates/rand/0.10.5
     https://github.com/rust-random/rand
 
 Copyright 2018 Developers of the Rand project
@@ -6059,39 +5975,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  softbuffer 0.4.8
-    https://crates.io/crates/softbuffer/0.4.8
-    https://github.com/rust-windowing/softbuffer
-
-Copyright 2022 Kirill Chibisov
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights to
-use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
-of the Software, and to permit persons to whom the Software is furnished to do
-so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
-THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-
-
-================================================================================
-MIT License (MIT)
-================================================================================
-
-Used by:
-  prefix-trie 0.8.4
-    https://crates.io/crates/prefix-trie/0.8.4
+  prefix-trie 0.10.2
+    https://crates.io/crates/prefix-trie/0.10.2
     https://github.com/tiborschneider/prefix-trie
 
 Copyright 2022 Tibor Schneider
@@ -6108,9 +5993,12 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  utf8_iter 1.0.4
-    https://crates.io/crates/utf8_iter/1.0.4
+  utf8_iter 1.1.0
+    https://crates.io/crates/utf8_iter/1.1.0
     https://github.com/hsivonen/utf8_iter
+  utf_types 1.0.0
+    https://crates.io/crates/utf_types/1.0.0
+    https://github.com/hsivonen/utf_types
 
 Copyright Mozilla Foundation
 
@@ -6144,8 +6032,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  mac_address 1.2.0
-    https://crates.io/crates/mac_address/1.2.0
+  mac_address 1.2.2
+    https://crates.io/crates/mac_address/1.2.2
     https://github.com/repnop/mac_address
 
 Copyright © 2018 Wesley Norris
@@ -6161,8 +6049,40 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  lru 0.18.2
-    https://crates.io/crates/lru/0.18.2
+  array-const-fn-init 0.1.1
+    https://crates.io/crates/array-const-fn-init/0.1.1
+    https://github.com/haraldh/array-const-fn-init
+
+MIT License
+
+Copyright (c) 2016 - 2018 Red Hat, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+================================================================================
+MIT License (MIT)
+================================================================================
+
+Used by:
+  lru 0.18.5
+    https://crates.io/crates/lru/0.18.5
     https://github.com/jeromefroe/lru-rs.git
 
 MIT License
@@ -6256,23 +6176,23 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  tauri-codegen 2.7.1
-    https://crates.io/crates/tauri-codegen/2.7.1
+  tauri-codegen 2.8.1
+    https://crates.io/crates/tauri-codegen/2.8.1
     https://github.com/tauri-apps/tauri
-  tauri-macros 2.7.1
-    https://crates.io/crates/tauri-macros/2.7.1
+  tauri-macros 2.8.1
+    https://crates.io/crates/tauri-macros/2.8.1
     https://github.com/tauri-apps/tauri
-  tauri-runtime-wry 2.12.1
-    https://crates.io/crates/tauri-runtime-wry/2.12.1
+  tauri-runtime-wry 2.14.0
+    https://crates.io/crates/tauri-runtime-wry/2.14.0
     https://github.com/tauri-apps/tauri
-  tauri-runtime 2.12.1
-    https://crates.io/crates/tauri-runtime/2.12.1
+  tauri-runtime 2.13.1
+    https://crates.io/crates/tauri-runtime/2.13.1
     https://github.com/tauri-apps/tauri
-  tauri-utils 2.10.1
-    https://crates.io/crates/tauri-utils/2.10.1
+  tauri-utils 2.11.1
+    https://crates.io/crates/tauri-utils/2.11.1
     https://github.com/tauri-apps/tauri
-  tauri 2.12.1
-    https://crates.io/crates/tauri/2.12.1
+  tauri 2.13.1
+    https://crates.io/crates/tauri/2.13.1
     https://github.com/tauri-apps/tauri
 
 MIT License
@@ -6335,8 +6255,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  json-patch 4.2.0
-    https://crates.io/crates/json-patch/4.2.0
+  json-patch 5.0.0
+    https://crates.io/crates/json-patch/5.0.0
     https://github.com/idubrov/json-patch
 
 MIT License
@@ -6431,14 +6351,14 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  darling 0.23.0
-    https://crates.io/crates/darling/0.23.0
+  darling 0.24.1
+    https://crates.io/crates/darling/0.24.1
     https://github.com/TedDriggs/darling
-  darling_core 0.23.0
-    https://crates.io/crates/darling_core/0.23.0
+  darling_core 0.24.1
+    https://crates.io/crates/darling_core/0.24.1
     https://github.com/TedDriggs/darling
-  darling_macro 0.23.0
-    https://crates.io/crates/darling_macro/0.23.0
+  darling_macro 0.24.1
+    https://crates.io/crates/darling_macro/0.24.1
     https://github.com/TedDriggs/darling
 
 MIT License
@@ -6533,8 +6453,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  ico 0.5.0
-    https://crates.io/crates/ico/0.5.0
+  ico 0.6.0
+    https://crates.io/crates/ico/0.6.0
     https://github.com/mdsteele/rust-ico
 
 MIT License
@@ -6565,45 +6485,13 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  crc32fast 1.5.0
-    https://crates.io/crates/crc32fast/1.5.0
+  crc32fast 1.5.6
+    https://crates.io/crates/crc32fast/1.5.6
     https://github.com/srijs/rust-crc32fast
 
 MIT License
 
 Copyright (c) 2018 Sam Rijs, Alex Crichton and contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-
-================================================================================
-MIT License (MIT)
-================================================================================
-
-Used by:
-  zeroize 1.8.2
-    https://crates.io/crates/zeroize/1.8.2
-    https://github.com/RustCrypto/utils
-
-MIT License
-
-Copyright (c) 2018-2021 The RustCrypto Project Developers
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -6795,8 +6683,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  tokio-macros 2.7.0
-    https://crates.io/crates/tokio-macros/2.7.0
+  tokio-macros 2.7.2
+    https://crates.io/crates/tokio-macros/2.7.2
     https://github.com/tokio-rs/tokio
 
 MIT License
@@ -6828,16 +6716,13 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  proc-macro-error-attr 1.0.4
-    https://crates.io/crates/proc-macro-error-attr/1.0.4
-    https://gitlab.com/CreepySkeleton/proc-macro-error
-  proc-macro-error 1.0.4
-    https://crates.io/crates/proc-macro-error/1.0.4
-    https://gitlab.com/CreepySkeleton/proc-macro-error
+  rfd 0.18.0
+    https://crates.io/crates/rfd/0.18.0
+    https://github.com/PolyMeilex/rfd
 
 MIT License
 
-Copyright (c) 2019-2020 CreepySkeleton
+Copyright (c) 2020 Bilal Elmoussaoui
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -6895,38 +6780,6 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  tinyvec_macros 0.1.1
-    https://crates.io/crates/tinyvec_macros/0.1.1
-    https://github.com/Soveu/tinyvec_macros
-
-MIT License
-
-Copyright (c) 2020 Soveu
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-
-================================================================================
-MIT License (MIT)
-================================================================================
-
-Used by:
   window-vibrancy 0.8.1
     https://crates.io/crates/window-vibrancy/0.8.1
     https://github.com/tauri-apps/tauri-plugin-vibrancy
@@ -6959,8 +6812,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  wry 0.57.0
-    https://crates.io/crates/wry/0.57.0
+  wry 0.58.2
+    https://crates.io/crates/wry/0.58.2
     https://github.com/tauri-apps/wry
 
 MIT License
@@ -7154,8 +7007,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  mdns-sd 0.21.4
-    https://crates.io/crates/mdns-sd/0.21.4
+  mdns-sd 0.21.7
+    https://crates.io/crates/mdns-sd/0.21.7
     https://github.com/keepsimple1/mdns-sd
 
 MIT License
@@ -7186,8 +7039,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  rustls-platform-verifier 0.7.0
-    https://crates.io/crates/rustls-platform-verifier/0.7.0
+  rustls-platform-verifier 0.7.1
+    https://crates.io/crates/rustls-platform-verifier/0.7.1
     https://github.com/rustls/rustls-platform-verifier
 
 MIT License
@@ -7218,8 +7071,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  rfd 0.16.0
-    https://crates.io/crates/rfd/0.16.0
+  rfd 0.18.0
+    https://crates.io/crates/rfd/0.18.0
     https://github.com/PolyMeilex/rfd
 
 MIT License
@@ -7250,8 +7103,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  jsonptr 0.7.1
-    https://crates.io/crates/jsonptr/0.7.1
+  jsonptr 0.8.2
+    https://crates.io/crates/jsonptr/0.8.2
     https://github.com/chanced/jsonptr
 
 MIT License
@@ -7282,8 +7135,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  muda 0.20.0
-    https://crates.io/crates/muda/0.20.0
+  muda 0.22.2
+    https://crates.io/crates/muda/0.22.2
     https://github.com/tauri-apps/muda
 
 MIT License
@@ -7314,8 +7167,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  dom_query 0.28.0
-    https://crates.io/crates/dom_query/0.28.0
+  dom_query 0.30.0
+    https://crates.io/crates/dom_query/0.30.0
     https://github.com/niklak/dom_query
 
 MIT License
@@ -7418,8 +7271,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  line-clipping 0.3.7
-    https://crates.io/crates/line-clipping/0.3.7
+  line-clipping 0.3.8
+    https://crates.io/crates/line-clipping/0.3.8
     https://github.com/ratatui/line-clipping
 
 MIT License
@@ -7450,8 +7303,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  socket-pktinfo 0.4.1
-    https://crates.io/crates/socket-pktinfo/0.4.1
+  socket-pktinfo 0.4.3
+    https://crates.io/crates/socket-pktinfo/0.4.3
     https://github.com/pixsper/socket-pktinfo
 
 MIT License
@@ -7528,11 +7381,11 @@ Used by:
   block2 0.6.2
     https://crates.io/crates/block2/0.6.2
     https://github.com/madsmtm/objc2
-  brotli-decompressor 6.0.1
-    https://crates.io/crates/brotli-decompressor/6.0.1
+  brotli-decompressor 6.4.2
+    https://crates.io/crates/brotli-decompressor/6.4.2
     https://github.com/dropbox/rust-brotli-decompressor
-  chrono 0.4.45
-    https://crates.io/crates/chrono/0.4.45
+  chrono 0.4.46
+    https://crates.io/crates/chrono/0.4.46
     https://github.com/chronotope/chrono
   dispatch2 0.3.1
     https://crates.io/crates/dispatch2/0.3.1
@@ -7546,17 +7399,14 @@ Used by:
   dpi 0.1.2
     https://crates.io/crates/dpi/0.1.2
     https://github.com/rust-windowing/winit
-  minisign-verify 0.2.5
-    https://crates.io/crates/minisign-verify/0.2.5
+  minisign-verify 0.3.2
+    https://crates.io/crates/minisign-verify/0.3.2
     https://github.com/jedisct1/rust-minisign-verify
   objc2-app-kit 0.3.2
     https://crates.io/crates/objc2-app-kit/0.3.2
     https://github.com/madsmtm/objc2
   objc2-core-foundation 0.3.2
     https://crates.io/crates/objc2-core-foundation/0.3.2
-    https://github.com/madsmtm/objc2
-  objc2-core-graphics 0.3.2
-    https://crates.io/crates/objc2-core-graphics/0.3.2
     https://github.com/madsmtm/objc2
   objc2-encode 4.1.0
     https://crates.io/crates/objc2-encode/4.1.0
@@ -7579,32 +7429,29 @@ Used by:
   objc2-quartz-core 0.3.2
     https://crates.io/crates/objc2-quartz-core/0.3.2
     https://github.com/madsmtm/objc2
+  objc2-uniform-type-identifiers 0.3.2
+    https://crates.io/crates/objc2-uniform-type-identifiers/0.3.2
+    https://github.com/madsmtm/objc2
   objc2-web-kit 0.3.2
     https://crates.io/crates/objc2-web-kit/0.3.2
     https://github.com/madsmtm/objc2
-  objc2 0.6.4
-    https://crates.io/crates/objc2/0.6.4
+  objc2 0.6.5
+    https://crates.io/crates/objc2/0.6.5
     https://github.com/madsmtm/objc2
-  ratatui 0.30.0
-    https://crates.io/crates/ratatui/0.30.0
-    https://github.com/ratatui/ratatui
-  siphasher 1.0.3
-    https://crates.io/crates/siphasher/1.0.3
-    https://github.com/jedisct1/rust-siphash
-  tauri-plugin-dialog 2.8.1
-    https://crates.io/crates/tauri-plugin-dialog/2.8.1
+  tauri-plugin-dialog 2.9.0
+    https://crates.io/crates/tauri-plugin-dialog/2.9.0
     https://github.com/tauri-apps/plugins-workspace
-  tauri-plugin-fs 2.6.0
-    https://crates.io/crates/tauri-plugin-fs/2.6.0
+  tauri-plugin-fs 2.8.0
+    https://crates.io/crates/tauri-plugin-fs/2.8.0
     https://github.com/tauri-apps/plugins-workspace
-  tauri-plugin-opener 2.7.0
-    https://crates.io/crates/tauri-plugin-opener/2.7.0
+  tauri-plugin-opener 2.7.3
+    https://crates.io/crates/tauri-plugin-opener/2.7.3
     https://github.com/tauri-apps/plugins-workspace
   tauri-plugin-process 2.4.0
     https://crates.io/crates/tauri-plugin-process/2.4.0
     https://github.com/tauri-apps/plugins-workspace
-  tauri-plugin-updater 2.13.1
-    https://crates.io/crates/tauri-plugin-updater/2.13.1
+  tauri-plugin-updater 2.14.1
+    https://crates.io/crates/tauri-plugin-updater/2.14.1
     https://github.com/tauri-apps/plugins-workspace
   webview2-com-macros 0.8.1
     https://crates.io/crates/webview2-com-macros/0.8.1
@@ -7630,32 +7477,38 @@ Used by:
   windows-interface 0.59.3
     https://crates.io/crates/windows-interface/0.59.3
     https://github.com/microsoft/windows-rs
+  windows-link 0.101.0
+    https://crates.io/crates/windows-link/0.101.0
+    https://github.com/microsoft/windows-rs
   windows-link 0.2.1
     https://crates.io/crates/windows-link/0.2.1
     https://github.com/microsoft/windows-rs
   windows-numerics 0.3.1
     https://crates.io/crates/windows-numerics/0.3.1
     https://github.com/microsoft/windows-rs
-  windows-registry 0.6.1
-    https://crates.io/crates/windows-registry/0.6.1
+  windows-registry 0.101.0
+    https://crates.io/crates/windows-registry/0.101.0
+    https://github.com/microsoft/windows-rs
+  windows-result 0.101.0
+    https://crates.io/crates/windows-result/0.101.0
     https://github.com/microsoft/windows-rs
   windows-result 0.4.1
     https://crates.io/crates/windows-result/0.4.1
     https://github.com/microsoft/windows-rs
+  windows-strings 0.101.0
+    https://crates.io/crates/windows-strings/0.101.0
+    https://github.com/microsoft/windows-rs
   windows-strings 0.5.1
     https://crates.io/crates/windows-strings/0.5.1
+    https://github.com/microsoft/windows-rs
+  windows-sys 0.101.0
+    https://crates.io/crates/windows-sys/0.101.0
     https://github.com/microsoft/windows-rs
   windows-sys 0.36.1
     https://crates.io/crates/windows-sys/0.36.1
     https://github.com/microsoft/windows-rs
-  windows-sys 0.60.2
-    https://crates.io/crates/windows-sys/0.60.2
-    https://github.com/microsoft/windows-rs
   windows-sys 0.61.2
     https://crates.io/crates/windows-sys/0.61.2
-    https://github.com/microsoft/windows-rs
-  windows-targets 0.53.5
-    https://crates.io/crates/windows-targets/0.53.5
     https://github.com/microsoft/windows-rs
   windows-threading 0.2.1
     https://crates.io/crates/windows-threading/0.2.1
@@ -7666,14 +7519,8 @@ Used by:
   windows 0.62.2
     https://crates.io/crates/windows/0.62.2
     https://github.com/microsoft/windows-rs
-  windows_x86_64_gnu 0.53.1
-    https://crates.io/crates/windows_x86_64_gnu/0.53.1
-    https://github.com/microsoft/windows-rs
   windows_x86_64_msvc 0.36.1
     https://crates.io/crates/windows_x86_64_msvc/0.36.1
-    https://github.com/microsoft/windows-rs
-  windows_x86_64_msvc 0.53.1
-    https://crates.io/crates/windows_x86_64_msvc/0.53.1
     https://github.com/microsoft/windows-rs
 
 MIT License
@@ -7701,14 +7548,14 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  tokio-stream 0.1.18
-    https://crates.io/crates/tokio-stream/0.1.18
+  tokio-stream 0.1.19
+    https://crates.io/crates/tokio-stream/0.1.19
     https://github.com/tokio-rs/tokio
-  tokio-util 0.7.18
-    https://crates.io/crates/tokio-util/0.7.18
+  tokio-util 0.7.20
+    https://crates.io/crates/tokio-util/0.7.20
     https://github.com/tokio-rs/tokio
-  tokio 1.53.1
-    https://crates.io/crates/tokio/1.53.1
+  tokio 1.54.2
+    https://crates.io/crates/tokio/1.54.2
     https://github.com/tokio-rs/tokio
 
 MIT License
@@ -7739,8 +7586,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  simd-adler32 0.3.9
-    https://crates.io/crates/simd-adler32/0.3.9
+  simd-adler32 0.3.10
+    https://crates.io/crates/simd-adler32/0.3.10
     https://github.com/mcountryman/simd-adler32
 
 MIT License
@@ -7952,17 +7799,11 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  async-recursion 1.1.1
-    https://crates.io/crates/async-recursion/1.1.1
-    https://github.com/dcchut/async-recursion
-  flume 0.11.1
-    https://crates.io/crates/flume/0.11.1
-    https://github.com/zesterer/flume
   flume 0.12.0
     https://crates.io/crates/flume/0.12.0
     https://github.com/zesterer/flume
-  rustc-hash 2.1.2
-    https://crates.io/crates/rustc-hash/2.1.2
+  rustc-hash 2.1.4
+    https://crates.io/crates/rustc-hash/2.1.4
     https://github.com/rust-lang/rustc-hash
 
 Permission is hereby granted, free of charge, to any
@@ -7997,53 +7838,53 @@ Used by:
   adler2 2.0.1
     https://crates.io/crates/adler2/2.0.1
     https://github.com/oyvindln/adler2
-  anyhow 1.0.104
-    https://crates.io/crates/anyhow/1.0.104
+  anyhow 1.0.105
+    https://crates.io/crates/anyhow/1.0.105
     https://github.com/dtolnay/anyhow
   async-channel 2.5.0
     https://crates.io/crates/async-channel/2.5.0
     https://github.com/smol-rs/async-channel
-  async-executor 1.14.0
-    https://crates.io/crates/async-executor/1.14.0
+  async-executor 1.14.1
+    https://crates.io/crates/async-executor/1.14.1
     https://github.com/smol-rs/async-executor
   async-io 2.6.0
     https://crates.io/crates/async-io/2.6.0
     https://github.com/smol-rs/async-io
-  async-lock 3.4.2
-    https://crates.io/crates/async-lock/3.4.2
+  async-lock 3.5.0
+    https://crates.io/crates/async-lock/3.5.0
     https://github.com/smol-rs/async-lock
-  async-process 2.5.0
-    https://crates.io/crates/async-process/2.5.0
+  async-process 2.6.0
+    https://crates.io/crates/async-process/2.6.0
     https://github.com/smol-rs/async-process
-  async-signal 0.2.14
-    https://crates.io/crates/async-signal/0.2.14
+  async-signal 0.2.15
+    https://crates.io/crates/async-signal/0.2.15
     https://github.com/smol-rs/async-signal
-  async-task 4.7.1
-    https://crates.io/crates/async-task/4.7.1
+  async-task 4.8.0
+    https://crates.io/crates/async-task/4.8.0
     https://github.com/smol-rs/async-task
-  async-trait 0.1.89
-    https://crates.io/crates/async-trait/0.1.89
+  async-trait 0.1.92
+    https://crates.io/crates/async-trait/0.1.92
     https://github.com/dtolnay/async-trait
   atomic-waker 1.1.2
     https://crates.io/crates/atomic-waker/1.1.2
     https://github.com/smol-rs/atomic-waker
-  blocking 1.6.2
-    https://crates.io/crates/blocking/1.6.2
+  blocking 1.7.0
+    https://crates.io/crates/blocking/1.7.0
     https://github.com/smol-rs/blocking
-  camino 1.2.2
-    https://crates.io/crates/camino/1.2.2
+  camino 1.2.6
+    https://crates.io/crates/camino/1.2.6
     https://github.com/camino-rs/camino
-  cargo-platform 0.1.9
-    https://crates.io/crates/cargo-platform/0.1.9
+  cargo-platform 0.3.3
+    https://crates.io/crates/cargo-platform/0.3.3
     https://github.com/rust-lang/cargo
-  cargo_metadata 0.19.2
-    https://crates.io/crates/cargo_metadata/0.19.2
+  cargo_metadata 0.23.1
+    https://crates.io/crates/cargo_metadata/0.23.1
     https://github.com/oli-obk/cargo_metadata
   concurrent-queue 2.5.0
     https://crates.io/crates/concurrent-queue/2.5.0
     https://github.com/smol-rs/concurrent-queue
-  displaydoc 0.2.6
-    https://crates.io/crates/displaydoc/0.2.6
+  displaydoc 0.2.7
+    https://crates.io/crates/displaydoc/0.2.7
     https://github.com/yaahc/displaydoc
   dtoa 1.0.11
     https://crates.io/crates/dtoa/1.0.11
@@ -8054,27 +7895,30 @@ Used by:
   endi 1.1.1
     https://crates.io/crates/endi/1.1.1
     https://github.com/zeenix/endi
-  erased-serde 0.4.10
-    https://crates.io/crates/erased-serde/0.4.10
+  erased-serde 0.4.11
+    https://crates.io/crates/erased-serde/0.4.11
     https://github.com/dtolnay/erased-serde
   event-listener-strategy 0.5.4
     https://crates.io/crates/event-listener-strategy/0.5.4
     https://github.com/smol-rs/event-listener-strategy
-  event-listener 5.4.1
-    https://crates.io/crates/event-listener/5.4.1
+  event-listener 5.4.2
+    https://crates.io/crates/event-listener/5.4.2
     https://github.com/smol-rs/event-listener
-  fastrand 2.4.1
-    https://crates.io/crates/fastrand/2.4.1
+  fastrand 2.5.0
+    https://crates.io/crates/fastrand/2.5.0
     https://github.com/smol-rs/fastrand
-  futures-lite 2.6.1
-    https://crates.io/crates/futures-lite/2.6.1
+  futures-lite 2.7.0
+    https://crates.io/crates/futures-lite/2.7.0
     https://github.com/smol-rs/futures-lite
-  indoc 2.0.7
-    https://crates.io/crates/indoc/2.0.7
+  indoc 2.0.8
+    https://crates.io/crates/indoc/2.0.8
     https://github.com/dtolnay/indoc
-  itoa 1.0.18
-    https://crates.io/crates/itoa/1.0.18
+  itoa 1.0.19
+    https://crates.io/crates/itoa/1.0.19
     https://github.com/dtolnay/itoa
+  lazy_static 1.5.1
+    https://crates.io/crates/lazy_static/1.5.1
+    https://github.com/rust-lang-nursery/lazy-static.rs
   linux-raw-sys 0.12.1
     https://crates.io/crates/linux-raw-sys/0.12.1
     https://github.com/sunfishcode/linux-raw-sys
@@ -8087,41 +7931,32 @@ Used by:
   parking 2.2.1
     https://crates.io/crates/parking/2.2.1
     https://github.com/smol-rs/parking
-  pathdiff 0.2.3
-    https://crates.io/crates/pathdiff/0.2.3
-    https://github.com/Manishearth/pathdiff
-  pin-project-lite 0.2.17
-    https://crates.io/crates/pin-project-lite/0.2.17
+  pin-project-lite 0.2.19
+    https://crates.io/crates/pin-project-lite/0.2.19
     https://github.com/taiki-e/pin-project-lite
   piper 0.2.5
     https://crates.io/crates/piper/0.2.5
     https://github.com/smol-rs/piper
-  polling 3.11.0
-    https://crates.io/crates/polling/3.11.0
+  polling 3.12.0
+    https://crates.io/crates/polling/3.12.0
     https://github.com/smol-rs/polling
-  portable-atomic 1.13.1
-    https://crates.io/crates/portable-atomic/1.13.1
+  portable-atomic 1.15.0
+    https://crates.io/crates/portable-atomic/1.15.0
     https://github.com/taiki-e/portable-atomic
-  proc-macro-crate 1.3.1
-    https://crates.io/crates/proc-macro-crate/1.3.1
-    https://github.com/bkchr/proc-macro-crate
-  proc-macro-crate 2.0.2
-    https://crates.io/crates/proc-macro-crate/2.0.2
-    https://github.com/bkchr/proc-macro-crate
   proc-macro-crate 3.5.0
     https://crates.io/crates/proc-macro-crate/3.5.0
     https://github.com/bkchr/proc-macro-crate
-  proc-macro2 1.0.106
-    https://crates.io/crates/proc-macro2/1.0.106
+  proc-macro2 1.0.107
+    https://crates.io/crates/proc-macro2/1.0.107
     https://github.com/dtolnay/proc-macro2
-  quote 1.0.45
-    https://crates.io/crates/quote/1.0.45
+  quote 1.0.47
+    https://crates.io/crates/quote/1.0.47
     https://github.com/dtolnay/quote
-  rustix 1.1.4
-    https://crates.io/crates/rustix/1.1.4
+  rustix 1.1.6
+    https://crates.io/crates/rustix/1.1.6
     https://github.com/bytecodealliance/rustix
-  rustversion 1.0.22
-    https://crates.io/crates/rustversion/1.0.22
+  rustversion 1.0.23
+    https://crates.io/crates/rustversion/1.0.23
     https://github.com/dtolnay/rustversion
   semver 1.0.28
     https://crates.io/crates/semver/1.0.28
@@ -8129,71 +7964,62 @@ Used by:
   serde-untagged 0.1.9
     https://crates.io/crates/serde-untagged/0.1.9
     https://github.com/dtolnay/serde-untagged
-  serde 1.0.229
-    https://crates.io/crates/serde/1.0.229
+  serde 1.0.230
+    https://crates.io/crates/serde/1.0.230
     https://github.com/serde-rs/serde
-  serde_core 1.0.229
-    https://crates.io/crates/serde_core/1.0.229
+  serde_core 1.0.230
+    https://crates.io/crates/serde_core/1.0.230
     https://github.com/serde-rs/serde
-  serde_derive 1.0.229
-    https://crates.io/crates/serde_derive/1.0.229
+  serde_derive 1.0.230
+    https://crates.io/crates/serde_derive/1.0.230
     https://github.com/serde-rs/serde
   serde_derive_internals 0.29.1
     https://crates.io/crates/serde_derive_internals/0.29.1
     https://github.com/serde-rs/serde
-  serde_json 1.0.151
-    https://crates.io/crates/serde_json/1.0.151
+  serde_json 1.0.157
+    https://crates.io/crates/serde_json/1.0.157
     https://github.com/serde-rs/json
-  serde_repr 0.1.20
-    https://crates.io/crates/serde_repr/0.1.20
+  serde_repr 0.1.21
+    https://crates.io/crates/serde_repr/0.1.21
     https://github.com/dtolnay/serde-repr
-  servo_arc 0.4.3
-    https://crates.io/crates/servo_arc/0.4.3
+  servo_arc 0.5.0
+    https://crates.io/crates/servo_arc/0.5.0
     https://github.com/servo/stylo
-  syn 1.0.109
-    https://crates.io/crates/syn/1.0.109
+  syn 2.0.119
+    https://crates.io/crates/syn/2.0.119
     https://github.com/dtolnay/syn
-  syn 2.0.117
-    https://crates.io/crates/syn/2.0.117
+  syn 3.0.10
+    https://crates.io/crates/syn/3.0.10
     https://github.com/dtolnay/syn
-  syn 3.0.3
-    https://crates.io/crates/syn/3.0.3
-    https://github.com/dtolnay/syn
-  thiserror-impl 1.0.69
-    https://crates.io/crates/thiserror-impl/1.0.69
-    https://github.com/dtolnay/thiserror
   thiserror-impl 2.0.21
     https://crates.io/crates/thiserror-impl/2.0.21
-    https://github.com/dtolnay/thiserror
-  thiserror 1.0.69
-    https://crates.io/crates/thiserror/1.0.69
     https://github.com/dtolnay/thiserror
   thiserror 2.0.21
     https://crates.io/crates/thiserror/2.0.21
     https://github.com/dtolnay/thiserror
+  typed-path 0.13.0
+    https://crates.io/crates/typed-path/0.13.0
+    https://github.com/chipsenkbeil/typed-path
   typeid 1.0.3
     https://crates.io/crates/typeid/1.0.3
     https://github.com/dtolnay/typeid
-  unicode-ident 1.0.24
-    https://crates.io/crates/unicode-ident/1.0.24
+  unicode-ident 1.0.27
+    https://crates.io/crates/unicode-ident/1.0.27
     https://github.com/dtolnay/unicode-ident
   unsafe-libyaml 0.2.11
     https://crates.io/crates/unsafe-libyaml/0.2.11
     https://github.com/dtolnay/unsafe-libyaml
-  utf-8 0.7.6
-    https://crates.io/crates/utf-8/0.7.6
-    https://github.com/SimonSapin/rust-utf8
   x11-dl 2.21.0
     https://crates.io/crates/x11-dl/2.21.0
     https://github.com/AltF02/x11-rs.git
   x11 2.21.0
     https://crates.io/crates/x11/2.21.0
     https://github.com/AltF02/x11-rs.git
-  zmij 1.0.21
-    https://crates.io/crates/zmij/1.0.21
+  zmij 1.0.23
+    https://crates.io/crates/zmij/1.0.23
     https://github.com/dtolnay/zmij
-  zvariant_utils 3.3.1
-    https://crates.io/crates/zvariant_utils/3.3.1
+  zvariant_utils 4.2.0
+    https://crates.io/crates/zvariant_utils/4.2.0
     https://github.com/z-galaxy/zbus/
 
 Permission is hereby granted, free of charge, to any
@@ -8226,8 +8052,41 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  allocator-api2 0.2.21
-    https://crates.io/crates/allocator-api2/0.2.21
+  async-recursion 1.2.0
+    https://crates.io/crates/async-recursion/1.2.0
+    https://github.com/dcchut/async-recursion
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+================================================================================
+MIT License (MIT)
+================================================================================
+
+Used by:
+  allocator-api2 0.2.22
+    https://crates.io/crates/allocator-api2/0.2.22
     https://github.com/zakarumych/allocator-api2
 
 Permission is hereby granted, free of charge, to any
@@ -8260,11 +8119,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  winnow 0.5.40
-    https://crates.io/crates/winnow/0.5.40
-    https://github.com/winnow-rs/winnow
-  winnow 1.0.3
-    https://crates.io/crates/winnow/1.0.3
+  winnow 1.0.5
+    https://crates.io/crates/winnow/1.0.5
     https://github.com/winnow-rs/winnow
 
 Permission is hereby granted, free of charge, to any person obtaining
@@ -8320,71 +8176,99 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  atk-sys 0.18.2
-    https://crates.io/crates/atk-sys/0.18.2
+  siphasher 1.0.5
+    https://crates.io/crates/siphasher/1.0.5
+    https://github.com/jedisct1/rust-siphash
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+================================================================================
+MIT License (MIT)
+================================================================================
+
+Used by:
+  atk-sys 0.19.0
+    https://crates.io/crates/atk-sys/0.19.0
     https://github.com/gtk-rs/gtk3-rs
-  atk 0.18.2
-    https://crates.io/crates/atk/0.18.2
+  atk 0.19.0
+    https://crates.io/crates/atk/0.19.0
     https://github.com/gtk-rs/gtk3-rs
-  cairo-rs 0.18.5
-    https://crates.io/crates/cairo-rs/0.18.5
+  cairo-rs 0.22.11
+    https://crates.io/crates/cairo-rs/0.22.11
     https://github.com/gtk-rs/gtk-rs-core
-  cairo-sys-rs 0.18.2
-    https://crates.io/crates/cairo-sys-rs/0.18.2
+  cairo-sys-rs 0.22.9
+    https://crates.io/crates/cairo-sys-rs/0.22.9
     https://github.com/gtk-rs/gtk-rs-core
-  gdk-pixbuf-sys 0.18.0
-    https://crates.io/crates/gdk-pixbuf-sys/0.18.0
+  gdk-pixbuf-sys 0.22.9
+    https://crates.io/crates/gdk-pixbuf-sys/0.22.9
     https://github.com/gtk-rs/gtk-rs-core
-  gdk-pixbuf 0.18.5
-    https://crates.io/crates/gdk-pixbuf/0.18.5
+  gdk-pixbuf 0.22.11
+    https://crates.io/crates/gdk-pixbuf/0.22.11
     https://github.com/gtk-rs/gtk-rs-core
-  gdk-sys 0.18.2
-    https://crates.io/crates/gdk-sys/0.18.2
+  gdk-sys 0.19.0
+    https://crates.io/crates/gdk-sys/0.19.0
     https://github.com/gtk-rs/gtk3-rs
-  gdk 0.18.2
-    https://crates.io/crates/gdk/0.18.2
+  gdk 0.19.0
+    https://crates.io/crates/gdk/0.19.0
     https://github.com/gtk-rs/gtk3-rs
-  gdkwayland-sys 0.18.2
-    https://crates.io/crates/gdkwayland-sys/0.18.2
+  gdkwayland-sys 0.19.0
+    https://crates.io/crates/gdkwayland-sys/0.19.0
     https://github.com/gtk-rs/gtk3-rs
-  gdkx11-sys 0.18.2
-    https://crates.io/crates/gdkx11-sys/0.18.2
+  gdkx11-sys 0.19.0
+    https://crates.io/crates/gdkx11-sys/0.19.0
     https://github.com/gtk-rs/gtk3-rs
-  gdkx11 0.18.2
-    https://crates.io/crates/gdkx11/0.18.2
+  gdkx11 0.19.0
+    https://crates.io/crates/gdkx11/0.19.0
     https://github.com/gtk-rs/gtk3-rs
-  gio-sys 0.18.1
-    https://crates.io/crates/gio-sys/0.18.1
+  gio-sys 0.22.11
+    https://crates.io/crates/gio-sys/0.22.11
     https://github.com/gtk-rs/gtk-rs-core
-  gio 0.18.4
-    https://crates.io/crates/gio/0.18.4
+  gio 0.22.11
+    https://crates.io/crates/gio/0.22.11
     https://github.com/gtk-rs/gtk-rs-core
-  glib-macros 0.18.5
-    https://crates.io/crates/glib-macros/0.18.5
+  glib-macros 0.22.11
+    https://crates.io/crates/glib-macros/0.22.11
     https://github.com/gtk-rs/gtk-rs-core
-  glib-sys 0.18.1
-    https://crates.io/crates/glib-sys/0.18.1
+  glib-sys 0.22.11
+    https://crates.io/crates/glib-sys/0.22.11
     https://github.com/gtk-rs/gtk-rs-core
-  glib 0.18.5
-    https://crates.io/crates/glib/0.18.5
+  glib 0.22.11
+    https://crates.io/crates/glib/0.22.11
     https://github.com/gtk-rs/gtk-rs-core
-  gobject-sys 0.18.0
-    https://crates.io/crates/gobject-sys/0.18.0
+  gobject-sys 0.22.9
+    https://crates.io/crates/gobject-sys/0.22.9
     https://github.com/gtk-rs/gtk-rs-core
-  gtk-sys 0.18.2
-    https://crates.io/crates/gtk-sys/0.18.2
+  gtk-sys 0.19.0
+    https://crates.io/crates/gtk-sys/0.19.0
     https://github.com/gtk-rs/gtk3-rs
-  gtk3-macros 0.18.2
-    https://crates.io/crates/gtk3-macros/0.18.2
+  gtk3-macros 0.19.0
+    https://crates.io/crates/gtk3-macros/0.19.0
     https://github.com/gtk-rs/gtk3-rs
-  gtk 0.18.2
-    https://crates.io/crates/gtk/0.18.2
+  gtk 0.19.0
+    https://crates.io/crates/gtk/0.19.0
     https://github.com/gtk-rs/gtk3-rs
-  pango-sys 0.18.0
-    https://crates.io/crates/pango-sys/0.18.0
+  pango-sys 0.22.11
+    https://crates.io/crates/pango-sys/0.22.11
     https://github.com/gtk-rs/gtk-rs-core
-  pango 0.18.3
-    https://crates.io/crates/pango/0.18.3
+  pango 0.22.9
+    https://crates.io/crates/pango/0.22.9
     https://github.com/gtk-rs/gtk-rs-core
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -8440,8 +8324,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  ctor 1.0.13
-    https://crates.io/crates/ctor/1.0.13
+  ctor 1.0.14
+    https://crates.io/crates/ctor/1.0.14
     https://github.com/mmastrac/linktime
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
@@ -8455,8 +8339,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  tinyvec 1.11.0
-    https://crates.io/crates/tinyvec/1.11.0
+  tinyvec 1.13.3
+    https://crates.io/crates/tinyvec/1.13.3
     https://github.com/Lokathor/tinyvec
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
@@ -8471,14 +8355,14 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  javascriptcore-rs-sys 1.1.1
-    https://crates.io/crates/javascriptcore-rs-sys/1.1.1
+  javascriptcore-rs-sys 2.1.0
+    https://crates.io/crates/javascriptcore-rs-sys/2.1.0
     https://github.com/tauri-apps/javascriptcore-rs
-  soup3-sys 0.5.0
-    https://crates.io/crates/soup3-sys/0.5.0
+  soup3-sys 0.9.0
+    https://crates.io/crates/soup3-sys/0.9.0
     https://gitlab.gnome.org/World/Rust/soup3-rs
-  soup3 0.5.0
-    https://crates.io/crates/soup3/0.5.0
+  soup3 0.9.0
+    https://crates.io/crates/soup3/0.9.0
     https://gitlab.gnome.org/World/Rust/soup3-rs
 
 The MIT License (MIT)
@@ -8510,8 +8394,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  javascriptcore-rs 1.1.2
-    https://crates.io/crates/javascriptcore-rs/1.1.2
+  javascriptcore-rs 2.1.0
+    https://crates.io/crates/javascriptcore-rs/2.1.0
     https://github.com/tauri-apps/javascriptcore-rs
 
 The MIT License (MIT)
@@ -8544,8 +8428,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  spin 0.9.8
-    https://crates.io/crates/spin/0.9.8
+  spin 0.9.9
+    https://crates.io/crates/spin/0.9.9
     https://github.com/mvdnes/spin-rs.git
 
 The MIT License (MIT)
@@ -8575,9 +8459,12 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  tracing-core 0.1.36
-    https://crates.io/crates/tracing-core/0.1.36
+  tracing-core 0.1.37
+    https://crates.io/crates/tracing-core/0.1.37
     https://github.com/tokio-rs/tracing
+  zip 9.9.0
+    https://crates.io/crates/zip/9.9.0
+    https://github.com/zip-rs/zip2
 
 The MIT License (MIT)
 
@@ -8607,42 +8494,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  zip 4.6.1
-    https://crates.io/crates/zip/4.6.1
-    https://github.com/zip-rs/zip2.git
-
-The MIT License (MIT)
-
-Copyright (c) 2014 Mathijs van de Nes
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-Some files in the "tests/data" subdirectory of this repository are under other
-licences; see files named LICENSE.*.txt for details.
-
-================================================================================
-MIT License (MIT)
-================================================================================
-
-Used by:
-  typenum 1.20.0
-    https://crates.io/crates/typenum/1.20.0
+  typenum 1.20.1
+    https://crates.io/crates/typenum/1.20.1
     https://github.com/paholg/typenum
 
 The MIT License (MIT)
@@ -8673,17 +8526,17 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  phf 0.13.1
-    https://crates.io/crates/phf/0.13.1
+  phf 0.14.0
+    https://crates.io/crates/phf/0.14.0
     https://github.com/rust-phf/rust-phf
-  phf_generator 0.13.1
-    https://crates.io/crates/phf_generator/0.13.1
+  phf_generator 0.14.0
+    https://crates.io/crates/phf_generator/0.14.0
     https://github.com/rust-phf/rust-phf
-  phf_macros 0.13.1
-    https://crates.io/crates/phf_macros/0.13.1
+  phf_macros 0.14.0
+    https://crates.io/crates/phf_macros/0.14.0
     https://github.com/rust-phf/rust-phf
-  phf_shared 0.13.1
-    https://crates.io/crates/phf_shared/0.13.1
+  phf_shared 0.14.0
+    https://crates.io/crates/phf_shared/0.14.0
     https://github.com/rust-phf/rust-phf
 
 The MIT License (MIT)
@@ -8748,17 +8601,17 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  aho-corasick 1.1.4
-    https://crates.io/crates/aho-corasick/1.1.4
+  aho-corasick 1.1.5
+    https://crates.io/crates/aho-corasick/1.1.5
     https://github.com/BurntSushi/aho-corasick
-  byteorder 1.5.0
-    https://crates.io/crates/byteorder/1.5.0
+  byteorder 1.5.1
+    https://crates.io/crates/byteorder/1.5.1
     https://github.com/BurntSushi/byteorder
-  memchr 2.8.1
-    https://crates.io/crates/memchr/2.8.1
+  memchr 2.8.4
+    https://crates.io/crates/memchr/2.8.4
     https://github.com/BurntSushi/memchr
-  walkdir 2.5.0
-    https://crates.io/crates/walkdir/2.5.0
+  walkdir 2.5.1
+    https://crates.io/crates/walkdir/2.5.1
     https://github.com/BurntSushi/walkdir
 
 The MIT License (MIT)
@@ -8789,8 +8642,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  nix 0.30.1
-    https://crates.io/crates/nix/0.30.1
+  nix 0.32.0
+    https://crates.io/crates/nix/0.32.0
     https://github.com/nix-rust/nix
 
 The MIT License (MIT)
@@ -8922,8 +8775,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  data-encoding 2.11.0
-    https://crates.io/crates/data-encoding/2.11.0
+  data-encoding 2.11.1
+    https://crates.io/crates/data-encoding/2.11.1
     https://github.com/ia0/data-encoding
 
 The MIT License (MIT)
@@ -8955,8 +8808,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  kasuari 0.4.12
-    https://crates.io/crates/kasuari/0.4.12
+  kasuari 0.4.13
+    https://crates.io/crates/kasuari/0.4.13
     https://github.com/ratatui/kasuari
 
 The MIT License (MIT)
@@ -9023,6 +8876,40 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
+  quick-xml 0.42.0
+    https://crates.io/crates/quick-xml/0.42.0
+    https://github.com/tafia/quick-xml
+
+The MIT License (MIT)
+
+Copyright (c) 2016 Johann Tuffe
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+================================================================================
+MIT License (MIT)
+================================================================================
+
+Used by:
   ratatui-core 0.1.2
     https://crates.io/crates/ratatui-core/0.1.2
     https://github.com/ratatui/ratatui
@@ -9031,6 +8918,9 @@ Used by:
     https://github.com/ratatui/ratatui
   ratatui-widgets 0.3.2
     https://crates.io/crates/ratatui-widgets/0.3.2
+    https://github.com/ratatui/ratatui
+  ratatui 0.30.2
+    https://crates.io/crates/ratatui/0.30.2
     https://github.com/ratatui/ratatui
 
 The MIT License (MIT)
@@ -9097,11 +8987,11 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  console 0.16.3
-    https://crates.io/crates/console/0.16.3
+  console 0.16.8
+    https://crates.io/crates/console/0.16.8
     https://github.com/console-rs/console
-  dialoguer 0.12.0
-    https://crates.io/crates/dialoguer/0.12.0
+  dialoguer 0.12.1
+    https://crates.io/crates/dialoguer/0.12.1
     https://github.com/console-rs/dialoguer
 
 The MIT License (MIT)
@@ -9133,17 +9023,17 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  crossbeam-channel 0.5.15
-    https://crates.io/crates/crossbeam-channel/0.5.15
+  crossbeam-channel 0.5.17
+    https://crates.io/crates/crossbeam-channel/0.5.17
     https://github.com/crossbeam-rs/crossbeam
-  crossbeam-epoch 0.9.20
-    https://crates.io/crates/crossbeam-epoch/0.9.20
+  crossbeam-epoch 0.9.21
+    https://crates.io/crates/crossbeam-epoch/0.9.21
     https://github.com/crossbeam-rs/crossbeam
-  crossbeam-queue 0.3.12
-    https://crates.io/crates/crossbeam-queue/0.3.12
+  crossbeam-queue 0.3.14
+    https://crates.io/crates/crossbeam-queue/0.3.14
     https://github.com/crossbeam-rs/crossbeam
-  crossbeam-utils 0.8.21
-    https://crates.io/crates/crossbeam-utils/0.8.21
+  crossbeam-utils 0.8.23
+    https://crates.io/crates/crossbeam-utils/0.8.23
     https://github.com/crossbeam-rs/crossbeam
 
 The MIT License (MIT)
@@ -9212,8 +9102,40 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  open 5.3.5
-    https://crates.io/crates/open/5.3.5
+  base64 0.23.1
+    https://crates.io/crates/base64/0.23.1
+    https://github.com/marshallpierce/rust-base64
+
+The MIT License (MIT)
+
+Copyright (c) 2025 Alice Maz, Marshall Pierce
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+================================================================================
+MIT License (MIT)
+================================================================================
+
+Used by:
+  open 5.4.5
+    https://crates.io/crates/open/5.4.5
     https://github.com/Byron/open-rs
 
 The MIT License (MIT)
@@ -9281,74 +9203,9 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  generic-array 0.14.7
-    https://crates.io/crates/generic-array/0.14.7
-    https://github.com/fizyk20/generic-array.git
-
-The MIT License (MIT)
-
-Copyright (c) 2015 Bartłomiej Kamiński
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-================================================================================
-MIT License (MIT)
-================================================================================
-
-Used by:
-  quick-xml 0.41.0
-    https://crates.io/crates/quick-xml/0.41.0
-    https://github.com/tafia/quick-xml
-
-The MIT License (MIT)
-
-Copyright (c) 2016 Johann Tuffe
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
-
-
-================================================================================
-MIT License (MIT)
-================================================================================
-
-Used by:
-  hashlink 0.10.0
-    https://crates.io/crates/hashlink/0.10.0
-    https://github.com/kyren/hashlink
+  hashlink 0.11.1
+    https://crates.io/crates/hashlink/0.11.1
+    https://github.com/djc/hashlink
 
 This work is derived in part from the `linked-hash-map` crate, Copyright (c)
 2015 The Rust Project Developers
@@ -9382,8 +9239,8 @@ MIT License (MIT)
 ================================================================================
 
 Used by:
-  ratatui-textarea 0.9.2
-    https://crates.io/crates/ratatui-textarea/0.9.2
+  ratatui-textarea 0.9.5
+    https://crates.io/crates/ratatui-textarea/0.9.5
     https://github.com/ratatui/ratatui-textarea
 
 the MIT License
@@ -9802,8 +9659,8 @@ Used by:
   cssparser-macros 0.7.1
     https://crates.io/crates/cssparser-macros/0.7.1
     https://github.com/servo/rust-cssparser
-  cssparser 0.37.0
-    https://crates.io/crates/cssparser/0.37.0
+  cssparser 0.38.0
+    https://crates.io/crates/cssparser/0.38.0
     https://github.com/servo/rust-cssparser
 
 Mozilla Public License Version 2.0
@@ -10189,8 +10046,8 @@ Used by:
   option-ext 0.2.0
     https://crates.io/crates/option-ext/0.2.0
     https://github.com/soc/option-ext.git
-  selectors 0.38.0
-    https://crates.io/crates/selectors/0.38.0
+  selectors 0.41.0
+    https://crates.io/crates/selectors/0.41.0
     https://github.com/servo/stylo
 
 Mozilla Public License Version 2.0
@@ -10573,8 +10430,8 @@ Unicode License v3 (Unicode-3.0)
 ================================================================================
 
 Used by:
-  unicode-ident 1.0.24
-    https://crates.io/crates/unicode-ident/1.0.24
+  unicode-ident 1.0.27
+    https://crates.io/crates/unicode-ident/1.0.27
     https://github.com/dtolnay/unicode-ident
 
 UNICODE LICENSE V3
@@ -10623,59 +10480,59 @@ Unicode License v3 (Unicode-3.0)
 ================================================================================
 
 Used by:
-  icu_collections 2.2.0
-    https://crates.io/crates/icu_collections/2.2.0
+  icu_collections 2.4.0
+    https://crates.io/crates/icu_collections/2.4.0
     https://github.com/unicode-org/icu4x
-  icu_locale_core 2.2.0
-    https://crates.io/crates/icu_locale_core/2.2.0
+  icu_locale_core 2.4.0
+    https://crates.io/crates/icu_locale_core/2.4.0
     https://github.com/unicode-org/icu4x
-  icu_normalizer 2.2.0
-    https://crates.io/crates/icu_normalizer/2.2.0
+  icu_normalizer 2.4.0
+    https://crates.io/crates/icu_normalizer/2.4.0
     https://github.com/unicode-org/icu4x
-  icu_normalizer_data 2.2.0
-    https://crates.io/crates/icu_normalizer_data/2.2.0
+  icu_normalizer_data 2.4.0
+    https://crates.io/crates/icu_normalizer_data/2.4.0
     https://github.com/unicode-org/icu4x
-  icu_properties 2.2.0
-    https://crates.io/crates/icu_properties/2.2.0
+  icu_properties 2.4.0
+    https://crates.io/crates/icu_properties/2.4.0
     https://github.com/unicode-org/icu4x
-  icu_properties_data 2.2.0
-    https://crates.io/crates/icu_properties_data/2.2.0
+  icu_properties_data 2.4.0
+    https://crates.io/crates/icu_properties_data/2.4.0
     https://github.com/unicode-org/icu4x
-  icu_provider 2.2.0
-    https://crates.io/crates/icu_provider/2.2.0
+  icu_provider 2.4.0
+    https://crates.io/crates/icu_provider/2.4.0
     https://github.com/unicode-org/icu4x
-  litemap 0.8.2
-    https://crates.io/crates/litemap/0.8.2
+  litemap 0.8.3
+    https://crates.io/crates/litemap/0.8.3
     https://github.com/unicode-org/icu4x
-  potential_utf 0.1.5
-    https://crates.io/crates/potential_utf/0.1.5
+  potential_utf 0.1.6
+    https://crates.io/crates/potential_utf/0.1.6
     https://github.com/unicode-org/icu4x
-  tinystr 0.8.3
-    https://crates.io/crates/tinystr/0.8.3
+  tinystr 0.8.5
+    https://crates.io/crates/tinystr/0.8.5
     https://github.com/unicode-org/icu4x
-  writeable 0.6.3
-    https://crates.io/crates/writeable/0.6.3
+  writeable 0.6.4
+    https://crates.io/crates/writeable/0.6.4
     https://github.com/unicode-org/icu4x
-  yoke-derive 0.8.2
-    https://crates.io/crates/yoke-derive/0.8.2
+  yoke-derive 0.8.4
+    https://crates.io/crates/yoke-derive/0.8.4
     https://github.com/unicode-org/icu4x
-  yoke 0.8.2
-    https://crates.io/crates/yoke/0.8.2
+  yoke 0.8.4
+    https://crates.io/crates/yoke/0.8.4
     https://github.com/unicode-org/icu4x
-  zerofrom-derive 0.1.7
-    https://crates.io/crates/zerofrom-derive/0.1.7
+  zerofrom-derive 0.1.8
+    https://crates.io/crates/zerofrom-derive/0.1.8
     https://github.com/unicode-org/icu4x
   zerofrom 0.1.8
     https://crates.io/crates/zerofrom/0.1.8
     https://github.com/unicode-org/icu4x
-  zerotrie 0.2.4
-    https://crates.io/crates/zerotrie/0.2.4
+  zerotrie 0.2.5
+    https://crates.io/crates/zerotrie/0.2.5
     https://github.com/unicode-org/icu4x
-  zerovec-derive 0.11.3
-    https://crates.io/crates/zerovec-derive/0.11.3
+  zerovec-derive 0.11.7
+    https://crates.io/crates/zerovec-derive/0.11.7
     https://github.com/unicode-org/icu4x
-  zerovec 0.11.6
-    https://crates.io/crates/zerovec/0.11.6
+  zerovec 0.11.9
+    https://crates.io/crates/zerovec/0.11.9
     https://github.com/unicode-org/icu4x
 
 UNICODE LICENSE V3
@@ -10731,9 +10588,6 @@ zlib License (Zlib)
 ================================================================================
 
 Used by:
-  foldhash 0.1.5
-    https://crates.io/crates/foldhash/0.1.5
-    https://github.com/orlp/foldhash
   foldhash 0.2.0
     https://crates.io/crates/foldhash/0.2.0
     https://github.com/orlp/foldhash
@@ -10766,13 +10620,13 @@ JavaScript packages in the NetsCLI desktop app
 
 Packages:
 
-  @tauri-apps/api 2.12.1 (Apache-2.0 OR MIT)
-  @tauri-apps/plugin-opener 2.7.0 (MIT OR Apache-2.0)
+  @tauri-apps/api 2.13.0 (Apache-2.0 OR MIT)
+  @tauri-apps/plugin-opener 2.7.3 (MIT OR Apache-2.0)
   @tauri-apps/plugin-process 2.4.0 (MIT OR Apache-2.0)
-  @tauri-apps/plugin-updater 2.13.1 (MIT OR Apache-2.0)
-  lucide-react 1.52.0 (ISC)
-  react 19.3.0 (MIT)
-  react-dom 19.3.0 (MIT)
+  @tauri-apps/plugin-updater 2.14.1 (MIT OR Apache-2.0)
+  lucide-react 1.91.0 (ISC)
+  react 19.3.1 (MIT)
+  react-dom 19.3.1 (MIT)
   scheduler 0.28.0 (MIT)
 
 Packages that ship the same license file share one copy of it.
@@ -10782,8 +10636,8 @@ LICENSE-APACHE-2.0
 ================================================================================
 
 Used by:
-  @tauri-apps/api 2.12.1
-    https://www.npmjs.com/package/@tauri-apps/api/v/2.12.1
+  @tauri-apps/api 2.13.0
+    https://www.npmjs.com/package/@tauri-apps/api/v/2.13.0
 
 
                                  Apache License
@@ -10968,8 +10822,8 @@ LICENSE-MIT
 ================================================================================
 
 Used by:
-  @tauri-apps/api 2.12.1
-    https://www.npmjs.com/package/@tauri-apps/api/v/2.12.1
+  @tauri-apps/api 2.13.0
+    https://www.npmjs.com/package/@tauri-apps/api/v/2.13.0
 
 MIT License
 
@@ -10998,41 +10852,12 @@ LICENSE.spdx
 ================================================================================
 
 Used by:
-  @tauri-apps/api 2.12.1
-    https://www.npmjs.com/package/@tauri-apps/api/v/2.12.1
-
-SPDXVersion: SPDX-2.1
-DataLicense: CC0-1.0
-PackageName: tauri
-DataFormat: SPDXRef-1
-PackageSupplier: Organization: The Tauri Programme in the Commons Conservancy
-PackageHomePage: https://tauri.app
-PackageLicenseDeclared: Apache-2.0
-PackageLicenseDeclared: MIT
-PackageCopyrightText: 2019-2025, The Tauri Programme in the Commons Conservancy
-PackageSummary: <text>Tauri is a rust project that enables developers to make secure
-and small desktop applications using a web frontend.
-                </text>
-PackageComment: <text>The package includes the following libraries; see
-Relationship information.
-                </text>
-Created: 2019-05-20T09:00:00Z
-PackageDownloadLocation: git://github.com/tauri-apps/tauri
-PackageDownloadLocation: git+https://github.com/tauri-apps/tauri.git
-PackageDownloadLocation: git+ssh://github.com/tauri-apps/tauri.git
-Creator: Person: Daniel Thompson-Yvetot
-
-================================================================================
-LICENSE.spdx
-================================================================================
-
-Used by:
-  @tauri-apps/plugin-opener 2.7.0
-    https://www.npmjs.com/package/@tauri-apps/plugin-opener/v/2.7.0
+  @tauri-apps/plugin-opener 2.7.3
+    https://www.npmjs.com/package/@tauri-apps/plugin-opener/v/2.7.3
   @tauri-apps/plugin-process 2.4.0
     https://www.npmjs.com/package/@tauri-apps/plugin-process/v/2.4.0
-  @tauri-apps/plugin-updater 2.13.1
-    https://www.npmjs.com/package/@tauri-apps/plugin-updater/v/2.13.1
+  @tauri-apps/plugin-updater 2.14.1
+    https://www.npmjs.com/package/@tauri-apps/plugin-updater/v/2.14.1
 
 SPDXVersion: SPDX-2.1
 DataLicense: CC0-1.0
@@ -11060,8 +10885,8 @@ LICENSE
 ================================================================================
 
 Used by:
-  lucide-react 1.52.0
-    https://www.npmjs.com/package/lucide-react/v/1.52.0
+  lucide-react 1.91.0
+    https://www.npmjs.com/package/lucide-react/v/1.91.0
 
 ISC License
 
@@ -11112,10 +10937,10 @@ LICENSE
 ================================================================================
 
 Used by:
-  react 19.3.0
-    https://www.npmjs.com/package/react/v/19.3.0
-  react-dom 19.3.0
-    https://www.npmjs.com/package/react-dom/v/19.3.0
+  react 19.3.1
+    https://www.npmjs.com/package/react/v/19.3.1
+  react-dom 19.3.1
+    https://www.npmjs.com/package/react-dom/v/19.3.1
   scheduler 0.28.0
     https://www.npmjs.com/package/scheduler/v/0.28.0
 

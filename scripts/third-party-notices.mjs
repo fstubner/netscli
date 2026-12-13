@@ -28,6 +28,7 @@
 
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -43,17 +44,24 @@ function normalise(text) {
 }
 
 function cargoAbout(args) {
-  const result = spawnSync(
-    'cargo',
-    ['about', 'generate', '--fail', '--frozen', '-c', 'about.toml', 'about.hbs', ...args],
-    { cwd: repoRoot, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 },
-  );
-  if (result.error) throw new Error(`could not run cargo about: ${result.error.message}`);
-  if (result.status !== 0) {
-    process.stderr.write(result.stderr);
-    throw new Error(`cargo about ${args.join(' ')} exited with ${result.status}`);
+  // cargo-about refuses stdout redirection when invoked under PowerShell; -o writes UTF-8 directly on all shells.
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'netscli-about-'));
+  const outFile = path.join(tmpDir, 'notices.txt');
+  try {
+    const result = spawnSync(
+      'cargo',
+      ['about', 'generate', '--fail', '--frozen', '-c', 'about.toml', '-o', outFile, 'about.hbs', ...args],
+      { cwd: repoRoot, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 },
+    );
+    if (result.error) throw new Error(`could not run cargo about: ${result.error.message}`);
+    if (result.status !== 0) {
+      process.stderr.write(result.stderr);
+      throw new Error(`cargo about ${args.join(' ')} exited with ${result.status}`);
+    }
+    return normalise(fs.readFileSync(outFile, 'utf8'));
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
   }
-  return normalise(result.stdout);
 }
 
 /** The packages Vite can bundle: everything in the lockfile that is not a
