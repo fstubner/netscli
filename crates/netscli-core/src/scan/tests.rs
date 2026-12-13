@@ -39,6 +39,19 @@ fn test_timeout_error_classifies_as_filtered() {
     );
 }
 
+#[test]
+fn an_icmp_unreachable_classifies_as_filtered() {
+    // A host behind a firewall that rejects with ICMP returned an error row
+    // for every port it was asked about.
+    for kind in [ErrorKind::HostUnreachable, ErrorKind::NetworkUnreachable] {
+        assert_eq!(
+            classify_connect_error(kind),
+            PortStatus::Filtered,
+            "{kind:?}"
+        );
+    }
+}
+
 #[tokio::test]
 async fn test_scan_localhost_common_ports() {
     let scanner = PortScanner::new(10);
@@ -133,7 +146,7 @@ async fn test_http_probe_captures_banner_and_headers() {
     });
 
     let mut stream = TcpStream::connect(("127.0.0.1", port)).await.unwrap();
-    let (http, banner, raw) = probe_http(&mut stream, "127.0.0.1", 1000)
+    let (http, banner, raw) = probe_http(&mut stream, IpAddr::from([127, 0, 0, 1]), 1000)
         .await
         .expect("HTTP metadata should be captured");
 
@@ -147,18 +160,35 @@ async fn test_http_probe_captures_banner_and_headers() {
 }
 
 #[tokio::test]
+async fn the_http_probe_brackets_an_ipv6_host() {
+    // `Host: fe80::1` is malformed, and strict servers answered it with 400.
+    let (mut client, mut server) = tokio::io::duplex(4096);
+    let target: IpAddr = "fe80::1".parse().unwrap();
+    let probe = tokio::spawn(async move { probe_http(&mut client, target, 1000).await });
+
+    let mut request = vec![0_u8; 1024];
+    let read = server.read(&mut request).await.unwrap();
+    server.write_all(b"HTTP/1.1 200 OK\r\n\r\n").await.unwrap();
+    probe.await.unwrap().expect("a reply to parse");
+
+    let request = String::from_utf8_lossy(&request[..read]);
+    assert!(request.contains("\r\nHost: [fe80::1]\r\n"), "{request}");
+}
+
+#[tokio::test]
 async fn test_scan_captures_tls_metadata() {
     let CertifiedKey { cert, signing_key } =
         rcgen::generate_simple_self_signed(vec!["localhost".to_string()]).unwrap();
     let cert_chain = vec![CertificateDer::from(cert.der().to_vec())];
     let key = PrivateKeyDer::Pkcs8(PrivatePkcs8KeyDer::from(signing_key.serialize_der()));
-    let mut config =
-        rustls::ServerConfig::builder_with_provider(Arc::new(ring::default_provider()))
-            .with_safe_default_protocol_versions()
-            .unwrap()
-            .with_no_client_auth()
-            .with_single_cert(cert_chain, key)
-            .unwrap();
+    #[allow(deprecated)]
+    let provider = ring::default_provider();
+    let mut config = rustls::ServerConfig::builder_with_provider(Arc::new(provider))
+        .with_safe_default_protocol_versions()
+        .unwrap()
+        .with_no_client_auth()
+        .with_single_cert(cert_chain, key)
+        .unwrap();
     config.alpn_protocols = vec![b"http/1.1".to_vec()];
 
     let acceptor = TlsAcceptor::from(Arc::new(config));

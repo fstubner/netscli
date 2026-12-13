@@ -72,6 +72,9 @@ pub(in crate::scan) async fn probe_tls(
     timeout_ms: u64,
     service: Option<&str>,
 ) -> Option<(TlsProbe, Option<HttpProbe>, Option<String>, Option<String>)> {
+    // `ring` is chosen over `aws-lc-rs` to avoid CMake/NASM build requirements;
+    // rustls 0.23.49 deprecated `ring::default_provider()` for lacking post-quantum support.
+    #[allow(deprecated)]
     let provider = ring::default_provider();
     let verifier = Arc::new(ProbeVerifier(provider.clone()));
     let mut config = rustls::ClientConfig::builder_with_provider(Arc::new(provider))
@@ -110,8 +113,7 @@ pub(in crate::scan) async fn probe_tls(
     };
 
     if is_https_port(port, service) && alpn.as_deref() != Some("h2") {
-        if let Some((http, mut banner, raw)) =
-            probe_http(&mut tls_stream, &target.to_string(), timeout_ms).await
+        if let Some((http, mut banner, raw)) = probe_http(&mut tls_stream, target, timeout_ms).await
         {
             if let Some(proto) = tls.protocol.as_deref() {
                 banner = match banner {

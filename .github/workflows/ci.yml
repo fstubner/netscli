@@ -65,6 +65,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          persist-credentials: false
           fetch-depth: 0
       - id: filter
         shell: bash
@@ -108,7 +109,9 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # 22, matching pages.yml / release.yml / site.yml / site-preview.yml.
           # Node 20 left standard support in April 2026, and the split meant
@@ -139,11 +142,18 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       # install.sh is user-facing; the release/ scripts hold GH_TOKEN and
       # push to three package registries. Both are worth linting, and
       # neither is exercised by any other job.
       - name: shellcheck install.sh
-        run: shellcheck scripts/install.sh
+        run: shellcheck scripts/install.sh scripts/install_test.sh
+      # What install.sh checks before it installs, against a fake release:
+      # a wrong checksum or a signature that does not verify must stop it,
+      # and a download cut short must run nothing.
+      - name: test install.sh
+        run: bash scripts/install_test.sh
       - name: shellcheck release scripts
         run: shellcheck scripts/release/*.sh
       # The publish path only executes during a release, so a regression in
@@ -157,7 +167,15 @@ jobs:
       # reach, so its test answers in the API's place.
       - name: test Store submission script
         run: bash scripts/release/msstore-submit_test.sh
-      - name: PSScriptAnalyzer install.ps1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+      # The last check before a release goes public, and the builder of the
+      # in-app updater's latest.json. Both run only during a release, and a
+      # mistake in the first one would let an incomplete release out.
+      - name: test release asset and updater manifest checks
+        run: node --test scripts/release/*.test.mjs
+      - name: PSScriptAnalyzer install.ps1 and the release scripts
         shell: pwsh
         # Write-Host is intentional here (colored installer UX output, which
         # Write-Output can't do); the empty catch blocks are documented
@@ -165,10 +183,19 @@ jobs:
         # and BOM-less UTF-8 is the existing, working file encoding. None of
         # these are correctness bugs, so they're excluded rather than
         # rewriting a working installer for style alone.
+        #
+        # scripts/release/*.ps1 too. sign-windows-pe.ps1 and
+        # check-msi-signed.ps1 run only during a release, inside the Windows
+        # GUI build, and a failure in the first is what left v0.3.4 without
+        # Windows files for 1 h 38 min. Linting is the part of that path CI
+        # can reach without the signing credentials.
         run: |
           Install-Module -Name PSScriptAnalyzer -Force -Scope CurrentUser
-          $results = Invoke-ScriptAnalyzer -Path scripts/install.ps1 -Severity Warning,Error `
-            -ExcludeRule PSAvoidUsingWriteHost, PSAvoidUsingEmptyCatchBlock, PSUseBOMForUnicodeEncodedFile
+          $paths = @('scripts/install.ps1') + @(Get-ChildItem scripts/release/*.ps1 | ForEach-Object FullName)
+          $results = @($paths | ForEach-Object {
+            Invoke-ScriptAnalyzer -Path $_ -Severity Warning,Error `
+              -ExcludeRule PSAvoidUsingWriteHost, PSAvoidUsingEmptyCatchBlock, PSUseBOMForUnicodeEncodedFile
+          })
           $results | Format-Table -AutoSize
           if ($results.Count -gt 0) { exit 1 }
 
@@ -182,6 +209,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       # libpcap-dev: netscli-core pcap feature. GTK/WebKit: netscli-gui
       # (Tauri 2) — clippy --all-targets compiles the Tauri shell, which
       # won't link without these even when we only intend to lint Rust.
@@ -215,7 +244,7 @@ jobs:
         with:
           toolchain: "1.96.0"
           components: rustfmt, clippy
-      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2.9.2
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
           shared-key: lint
       - name: cargo fmt --check
@@ -247,6 +276,8 @@ jobs:
         os: [ubuntu-latest, macos-latest, windows-latest]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       # Linux needs libpcap for netscli-core's pcap feature and GTK/WebKit
       # for netscli-gui (Tauri 2). `cargo test --all` compiles the whole
@@ -269,7 +300,7 @@ jobs:
         with:
           toolchain: "1.96.0"
 
-      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2.9.2
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
           shared-key: test-${{ matrix.os }}
 
@@ -350,7 +381,9 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # 22 — see the note on the maintainability job. This one is also
           # load-bearing for jsdom: jsdom 30 pulls an undici that calls
@@ -380,6 +413,41 @@ jobs:
         run: npm run build
         working-directory: apps/netscli-gui
 
+  # Drive `netscli serve` with the official MCP TypeScript SDK client.
+  #
+  # The Rust tests check the server's replies against what the server itself
+  # expects. Every reply carried both `result` and `error` for months with all
+  # of them green, while the SDK most MCP clients are built on dropped those
+  # replies and timed out waiting for `initialize`. This asks the SDK instead.
+  mcp-smoke:
+    name: MCP SDK smoke test
+    needs: [changes, lint]
+    if: needs.changes.outputs.code == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Rust
+        # See the pin note on the lint job above.
+        uses: dtolnay/rust-toolchain@4360b52568e2003a75bf9bc1d59f33a8e3fc893c # stable
+        with:
+          toolchain: "1.96.0"
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          shared-key: mcp-smoke
+      - name: cargo build -p netscli
+        run: cargo build -p netscli
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+      - name: npm ci
+        run: npm ci --ignore-scripts
+        working-directory: scripts/mcp-smoke
+      - name: Connect, list tools and call one
+        run: node scripts/mcp-smoke/smoke.mjs target/debug/netscli
+
   # Release-config binary build. This catches regressions that only show
   # up under optimizations / lto that debug builds miss, and the artifact
   # upload makes it possible to grab a "tip of main" binary straight from
@@ -406,6 +474,8 @@ jobs:
         os: ${{ github.event_name == 'pull_request' && fromJSON('["ubuntu-latest"]') || fromJSON('["ubuntu-latest", "windows-latest", "macos-latest"]') }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - name: Install system dependencies (Linux)
         if: runner.os == 'Linux'
         run: |
@@ -419,13 +489,13 @@ jobs:
         uses: dtolnay/rust-toolchain@4360b52568e2003a75bf9bc1d59f33a8e3fc893c # stable
         with:
           toolchain: "1.96.0"
-      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2.9.2
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
           shared-key: release-${{ matrix.os }}
       - name: cargo build --release -p netscli
         run: cargo build --release -p netscli
       - name: Upload artifact
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: netscli-${{ matrix.os }}
           path: |
@@ -459,6 +529,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - name: Install system dependencies
         run: |
           # `|| true` so a broken third-party apt index cannot fail this job;
@@ -467,10 +539,12 @@ jobs:
           sudo apt-get update || true
           sudo apt-get install -y libpcap-dev pkg-config
       - name: Install Rust
-        uses: dtolnay/rust-toolchain@stable
+        # See the pin note on the lint job above. This was the one `uses:` in
+        # the repository still on a moving ref.
+        uses: dtolnay/rust-toolchain@4360b52568e2003a75bf9bc1d59f33a8e3fc893c # stable
         with:
           toolchain: "1.96.0"
-      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2.9.2
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
           shared-key: publish-dry-run
       # Mirrors the real publish in publish.yml exactly, minus the upload.
@@ -499,6 +573,7 @@ jobs:
       - lint
       - test
       - gui-build
+      - mcp-smoke
       - release-build
       - publish-dry-run
     runs-on: ubuntu-latest
