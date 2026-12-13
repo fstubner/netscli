@@ -39,6 +39,7 @@
   },
   "overrides": {
     "basic-ftp": "^6.2.1",
-    "@astrojs/language-server": "2.16.13"
+    "@astrojs/language-server": "2.16.13",
+    "@axe-core/webdriverjs": "4.13.0"
   }
 }
