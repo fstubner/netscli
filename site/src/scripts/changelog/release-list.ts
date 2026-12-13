@@ -75,7 +75,7 @@ export function renderReleaseDisclosure(item: HTMLElement, body: HTMLElement, in
   button.className = 'release-toggle';
   button.setAttribute('aria-controls', bodyId);
   button.setAttribute('aria-expanded', 'false');
-  button.setAttribute('aria-label', 'Show full release notes');
+  button.setAttribute('aria-label', 'Show more release notes');
   button.textContent = 'Show more';
   disclosure.append(button);
   item.append(disclosure);
@@ -107,7 +107,7 @@ export function setupReleaseDisclosure(item: HTMLElement, body: HTMLElement): vo
     body.style.setProperty('--release-expanded-height', `${body.scrollHeight}px`);
     item.classList.toggle('release-expanded', expanded);
     button.setAttribute('aria-expanded', String(expanded));
-    button.setAttribute('aria-label', expanded ? 'Collapse release notes' : 'Show full release notes');
+    button.setAttribute('aria-label', expanded ? 'Show less release notes' : 'Show more release notes');
     button.textContent = expanded ? 'Show less' : 'Show more';
     if (!expanded) item.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   });
