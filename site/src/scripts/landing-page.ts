@@ -125,11 +125,12 @@ export function initLandingPage(repo: string, cratesIoCrate?: string, npmPackage
           // fmtDownloads already appends "+" above 1000; don't double it.
           const shown = fmtDownloads(total);
           const text = complete || shown.endsWith("+") ? shown : `${shown}+`;
-          el.textContent = `${text} ${total === 1 ? "download" : "downloads"}`;
+          const visibleText = `${text} ${total === 1 ? "download" : "downloads"}`;
+          el.textContent = visibleText;
           el.dataset.totalDownloads = complete
             ? `Downloads: ${fmt(total)} from ${counted}`
             : `Downloads: ${fmt(total)} so far. One source has not reported.`;
-          el.setAttribute("aria-label", el.dataset.totalDownloads);
+          el.setAttribute("aria-label", `${visibleText} — ${el.dataset.totalDownloads}`);
           el.hidden = false;
         }
         refreshMetricSeparators();
