@@ -25,19 +25,20 @@
     "visual:check": "node ./scripts/visual-snapshot.mjs check"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.5",
-    "astro": "^7.3.5"
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.5.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
-    "@axe-core/cli": "^4.13.0",
-    "chromedriver": "^154.0.1",
+    "@axe-core/cli": "^4.14.1",
+    "chromedriver": "^159.0.0",
     "lighthouse": "^13.5.0",
     "linkedom": "^0.18.13",
-    "selenium-webdriver": "^4.50.0",
+    "selenium-webdriver": "^4.55.0",
     "typescript": "^5.5.0"
   },
   "overrides": {
-    "basic-ftp": "^6.2.1"
+    "basic-ftp": "^6.2.1",
+    "@astrojs/language-server": "2.16.13"
   }
 }
