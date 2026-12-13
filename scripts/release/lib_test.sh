@@ -47,8 +47,8 @@ PROBES="${TMP}/probe-count"
 : >"$PROBES"
 
 # These two shadow the real commands for the duration of the test. lib.sh
-# calls them by name, which shellcheck cannot see, hence the SC2317s.
-# shellcheck disable=SC2317
+# calls them by name, which shellcheck cannot see, hence the SC2317/SC2329s.
+# shellcheck disable=SC2317,SC2329
 curl() {
   local args=("$@") i
   for ((i = 0; i < ${#args[@]}; i++)); do
@@ -68,7 +68,7 @@ curl() {
 }
 
 # Keep the retry from actually waiting 30 seconds.
-# shellcheck disable=SC2317
+# shellcheck disable=SC2317,SC2329
 sleep() { :; }
 
 captured="$(verified_sha "https://example.invalid/download/v0.0.0" "netscli-fake")"
