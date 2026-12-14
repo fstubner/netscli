@@ -19,7 +19,7 @@ website now asks GitHub which releases are published, and labels any other
 version "Not yet released" whatever its heading says. An in-flight version
 keeps a bare heading and collects entries.
 
-## [0.3.5] - 2026-10-06
+## [0.3.5] - 2026-12-14
 
 ### Added
 
