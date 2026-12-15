@@ -37,7 +37,7 @@ dialoguer = "0.12"
 unicode-width = "0.2"
 # Already in the build through netscli-core. This crate asks it for the
 # machine's host name.
-sysinfo = "0.39"
+sysinfo = "0.40"
 
 [features]
 default = []
