@@ -1,5 +1,6 @@
 import type { Hero, HeroCommands, HeroDownload } from './types';
 import { INSTALL_PS1_COMMAND, INSTALL_SH_COMMAND } from './install-urls';
+import { MICROSOFT_STORE_URL } from './install';
 
 export const hero: Hero = {
   // Platforms only. "Open source" and "MIT" repeat in the footer and the
@@ -93,11 +94,19 @@ export const heroDownloads: HeroDownload[] = [
   {
     os: 'windows',
     name: 'Windows',
-    meta: 'AMD64',
+    meta: 'AMD64 · Microsoft Store',
+    ext: 'Store',
+    href: MICROSOFT_STORE_URL,
+    cue: 'Windows · Microsoft Store',
+    preferred: true,
+  },
+  {
+    os: 'windows',
+    name: 'Windows',
+    meta: 'AMD64 · Direct download',
     ext: 'msi',
     href: `${RELEASE_DOWNLOAD}/netscli-gui-windows-x86_64.msi`,
     cue: 'Windows · .msi installer',
-    preferred: true,
   },
   {
     os: 'macos',
